@@ -1,20 +1,45 @@
 {
-  "genereret": "2026-12-03T02:27:25.873302+00:00",
+  "genereret": "2026-12-04T02:23:08.329575+00:00",
   "antal": 19,
   "aktier": [
     {
-      "ticker": "DANSKE.CO",
-      "navn": "Danske Bank",
-      "dato": "2026-12-01",
-      "kurs": 370.8,
+      "ticker": "AMZN",
+      "navn": "Amazon",
+      "dato": "2026-12-02",
+      "kurs": 262.47,
       "score": 90,
       "signal": "Hold øje",
-      "rsi": 58.8,
-      "atr": 6.57,
-      "volumen_ratio": 1.05,
+      "rsi": 53.75,
+      "atr": 10.04,
+      "volumen_ratio": 1.13,
       "macd_kryds": "Bullish kryds",
-      "stop_loss": 357.67,
-      "kursmaal": 390.5,
+      "stop_loss": 242.38,
+      "kursmaal": 292.6,
+      "forklaring": {
+        "positive": [
+          "Kursen ligger over EMA20.",
+          "Kursen ligger over EMA50.",
+          "RSI viser moderat positivt momentum.",
+          "MACD har netop givet et positivt kryds."
+        ],
+        "negative": [
+          "Der mangler volumenbekræftelse."
+        ]
+      }
+    },
+    {
+      "ticker": "ORSTED.CO",
+      "navn": "Ørsted",
+      "dato": "2026-12-02",
+      "kurs": 147.1,
+      "score": 85,
+      "signal": "Hold øje",
+      "rsi": 61.48,
+      "atr": 4.39,
+      "volumen_ratio": 1.16,
+      "macd_kryds": "Bullish kryds",
+      "stop_loss": 138.32,
+      "kursmaal": 160.27,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -30,16 +55,16 @@
     {
       "ticker": "TSLA",
       "navn": "Tesla",
-      "dato": "2026-12-01",
-      "kurs": 424.46,
+      "dato": "2026-12-02",
+      "kurs": 424.59,
       "score": 80,
       "signal": "Hold øje",
-      "rsi": 62.63,
-      "atr": 18.99,
-      "volumen_ratio": 0.98,
+      "rsi": 62.66,
+      "atr": 18.53,
+      "volumen_ratio": 0.73,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 386.47,
-      "kursmaal": 481.44,
+      "stop_loss": 387.54,
+      "kursmaal": 480.17,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -52,26 +77,25 @@
       }
     },
     {
-      "ticker": "AMBU-B.CO",
-      "navn": "Ambu",
-      "dato": "2026-12-01",
-      "kurs": 94.55,
-      "score": 75,
+      "ticker": "DANSKE.CO",
+      "navn": "Danske Bank",
+      "dato": "2026-12-02",
+      "kurs": 373.3,
+      "score": 80,
       "signal": "Hold øje",
-      "rsi": 71.96,
-      "atr": 2.6,
-      "volumen_ratio": 0.83,
-      "macd_kryds": "Bullish kryds",
-      "stop_loss": 89.34,
-      "kursmaal": 102.36,
+      "rsi": 60.66,
+      "atr": 6.4,
+      "volumen_ratio": 0.67,
+      "macd_kryds": "Intet nyt kryds",
+      "stop_loss": 360.51,
+      "kursmaal": 392.49,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
           "Kursen ligger over EMA50.",
-          "MACD har netop givet et positivt kryds."
+          "RSI viser moderat positivt momentum."
         ],
         "negative": [
-          "RSI er over 70, hvilket kan indikere en overkøbt aktie.",
           "Der mangler volumenbekræftelse."
         ]
       }
@@ -79,16 +103,16 @@
     {
       "ticker": "NOVO-B.CO",
       "navn": "Novo Nordisk",
-      "dato": "2026-12-01",
-      "kurs": 284.4,
-      "score": 75,
+      "dato": "2026-12-02",
+      "kurs": 283.45,
+      "score": 70,
       "signal": "Hold øje",
-      "rsi": 62.0,
-      "atr": 6.89,
-      "volumen_ratio": 1.15,
+      "rsi": 60.83,
+      "atr": 6.95,
+      "volumen_ratio": 0.83,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 270.62,
-      "kursmaal": 305.06,
+      "stop_loss": 269.54,
+      "kursmaal": 304.31,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -96,55 +120,6 @@
           "RSI viser moderat positivt momentum."
         ],
         "negative": [
-          "Der mangler volumenbekræftelse."
-        ]
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "navn": "Amazon",
-      "dato": "2026-12-01",
-      "kurs": 262.48,
-      "score": 75,
-      "signal": "Hold øje",
-      "rsi": 53.75,
-      "atr": 10.35,
-      "volumen_ratio": 1.15,
-      "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 241.79,
-      "kursmaal": 293.52,
-      "forklaring": {
-        "positive": [
-          "Kursen ligger over EMA20.",
-          "Kursen ligger over EMA50.",
-          "RSI viser moderat positivt momentum."
-        ],
-        "negative": [
-          "Der mangler volumenbekræftelse."
-        ]
-      }
-    },
-    {
-      "ticker": "GMAB.CO",
-      "navn": "Genmab",
-      "dato": "2026-12-01",
-      "kurs": 3948.0,
-      "score": 75,
-      "signal": "Hold øje",
-      "rsi": 72.18,
-      "atr": 128.33,
-      "volumen_ratio": 0.74,
-      "macd_kryds": "Bullish kryds",
-      "stop_loss": 3691.34,
-      "kursmaal": 4332.99,
-      "forklaring": {
-        "positive": [
-          "Kursen ligger over EMA20.",
-          "Kursen ligger over EMA50.",
-          "MACD har netop givet et positivt kryds."
-        ],
-        "negative": [
-          "RSI er over 70, hvilket kan indikere en overkøbt aktie.",
           "Der mangler volumenbekræftelse."
         ]
       }
@@ -152,41 +127,16 @@
     {
       "ticker": "AAPL",
       "navn": "Apple",
-      "dato": "2026-12-01",
-      "kurs": 351.19,
-      "score": 70,
-      "signal": "Afvent",
-      "rsi": 52.42,
-      "atr": 7.98,
-      "volumen_ratio": 0.79,
-      "macd_kryds": "Bearish kryds",
-      "stop_loss": 335.23,
-      "kursmaal": 375.12,
-      "forklaring": {
-        "positive": [
-          "Kursen ligger over EMA20.",
-          "Kursen ligger over EMA50.",
-          "RSI viser moderat positivt momentum."
-        ],
-        "negative": [
-          "MACD har netop givet et negativt kryds.",
-          "Der mangler volumenbekræftelse."
-        ]
-      }
-    },
-    {
-      "ticker": "DSV.CO",
-      "navn": "DSV",
-      "dato": "2026-12-01",
-      "kurs": 1479.0,
+      "dato": "2026-12-02",
+      "kurs": 350.95,
       "score": 70,
       "signal": "Hold øje",
-      "rsi": 63.09,
-      "atr": 37.96,
-      "volumen_ratio": 0.92,
+      "rsi": 52.17,
+      "atr": 7.61,
+      "volumen_ratio": 0.65,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 1403.08,
-      "kursmaal": 1592.88,
+      "stop_loss": 335.73,
+      "kursmaal": 373.79,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -201,16 +151,16 @@
     {
       "ticker": "PNDORA.CO",
       "navn": "Pandora",
-      "dato": "2026-12-01",
-      "kurs": 940.0,
+      "dato": "2026-12-02",
+      "kurs": 931.6,
       "score": 70,
       "signal": "Hold øje",
-      "rsi": 58.64,
-      "atr": 26.54,
-      "volumen_ratio": 0.76,
+      "rsi": 56.24,
+      "atr": 26.85,
+      "volumen_ratio": 1.06,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 886.91,
-      "kursmaal": 1019.63,
+      "stop_loss": 877.91,
+      "kursmaal": 1012.14,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -218,6 +168,54 @@
           "RSI viser moderat positivt momentum."
         ],
         "negative": [
+          "Der mangler volumenbekræftelse."
+        ]
+      }
+    },
+    {
+      "ticker": "GMAB.CO",
+      "navn": "Genmab",
+      "dato": "2026-12-02",
+      "kurs": 4051.0,
+      "score": 65,
+      "signal": "Hold øje",
+      "rsi": 74.82,
+      "atr": 129.24,
+      "volumen_ratio": 0.96,
+      "macd_kryds": "Intet nyt kryds",
+      "stop_loss": 3792.53,
+      "kursmaal": 4438.71,
+      "forklaring": {
+        "positive": [
+          "Kursen ligger over EMA20.",
+          "Kursen ligger over EMA50."
+        ],
+        "negative": [
+          "RSI er over 70, hvilket kan indikere en overkøbt aktie.",
+          "Der mangler volumenbekræftelse."
+        ]
+      }
+    },
+    {
+      "ticker": "AMBU-B.CO",
+      "navn": "Ambu",
+      "dato": "2026-12-02",
+      "kurs": 95.54,
+      "score": 65,
+      "signal": "Hold øje",
+      "rsi": 74.15,
+      "atr": 2.58,
+      "volumen_ratio": 0.66,
+      "macd_kryds": "Intet nyt kryds",
+      "stop_loss": 90.38,
+      "kursmaal": 103.28,
+      "forklaring": {
+        "positive": [
+          "Kursen ligger over EMA20.",
+          "Kursen ligger over EMA50."
+        ],
+        "negative": [
+          "RSI er over 70, hvilket kan indikere en overkøbt aktie.",
           "Der mangler volumenbekræftelse."
         ]
       }
@@ -225,16 +223,16 @@
     {
       "ticker": "META",
       "navn": "Meta",
-      "dato": "2026-12-01",
-      "kurs": 647.97,
+      "dato": "2026-12-02",
+      "kurs": 646.3,
       "score": 65,
       "signal": "Hold øje",
-      "rsi": 54.74,
-      "atr": 24.76,
-      "volumen_ratio": 0.89,
+      "rsi": 54.28,
+      "atr": 24.28,
+      "volumen_ratio": 0.72,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 598.45,
-      "kursmaal": 722.25,
+      "stop_loss": 597.74,
+      "kursmaal": 719.14,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -247,23 +245,22 @@
       }
     },
     {
-      "ticker": "ORSTED.CO",
-      "navn": "Ørsted",
-      "dato": "2026-12-01",
-      "kurs": 140.2,
-      "score": 60,
+      "ticker": "DSV.CO",
+      "navn": "DSV",
+      "dato": "2026-12-02",
+      "kurs": 1496.0,
+      "score": 55,
       "signal": "Afvent",
-      "rsi": 52.85,
-      "atr": 4.06,
-      "volumen_ratio": 0.85,
+      "rsi": 65.16,
+      "atr": 36.82,
+      "volumen_ratio": 0.58,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 132.08,
-      "kursmaal": 152.38,
+      "stop_loss": 1422.36,
+      "kursmaal": 1606.46,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
-          "Kursen ligger over EMA50.",
-          "RSI viser moderat positivt momentum."
+          "Kursen ligger over EMA50."
         ],
         "negative": [
           "Der mangler volumenbekræftelse."
@@ -273,16 +270,16 @@
     {
       "ticker": "MAERSK-B.CO",
       "navn": "Mærsk B",
-      "dato": "2026-12-01",
-      "kurs": 20400.0,
+      "dato": "2026-12-02",
+      "kurs": 21120.0,
       "score": 50,
       "signal": "Afvent",
-      "rsi": 46.91,
-      "atr": 729.75,
-      "volumen_ratio": 0.95,
+      "rsi": 53.76,
+      "atr": 729.06,
+      "volumen_ratio": 0.84,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 18940.49,
-      "kursmaal": 22589.26,
+      "stop_loss": 19661.88,
+      "kursmaal": 23307.17,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -297,16 +294,40 @@
     {
       "ticker": "ZEAL.CO",
       "navn": "Zealand Pharma",
-      "dato": "2026-12-01",
-      "kurs": 234.9,
+      "dato": "2026-12-02",
+      "kurs": 238.3,
       "score": 40,
       "signal": "Afvent",
-      "rsi": 51.31,
-      "atr": 8.57,
-      "volumen_ratio": 0.86,
+      "rsi": 53.93,
+      "atr": 8.5,
+      "volumen_ratio": 0.74,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 217.77,
-      "kursmaal": 260.6,
+      "stop_loss": 221.29,
+      "kursmaal": 263.81,
+      "forklaring": {
+        "positive": [
+          "Kursen ligger over EMA20.",
+          "RSI viser moderat positivt momentum."
+        ],
+        "negative": [
+          "Kursen ligger under EMA50.",
+          "Der mangler volumenbekræftelse."
+        ]
+      }
+    },
+    {
+      "ticker": "VWS.CO",
+      "navn": "Vestas",
+      "dato": "2026-12-02",
+      "kurs": 182.3,
+      "score": 40,
+      "signal": "Afvent",
+      "rsi": 49.6,
+      "atr": 7.6,
+      "volumen_ratio": 0.87,
+      "macd_kryds": "Intet nyt kryds",
+      "stop_loss": 167.1,
+      "kursmaal": 205.09,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -321,16 +342,16 @@
     {
       "ticker": "GOOGL",
       "navn": "Alphabet",
-      "dato": "2026-12-01",
-      "kurs": 299.98,
+      "dato": "2026-12-02",
+      "kurs": 291.63,
       "score": 40,
       "signal": "Afvent",
-      "rsi": 53.57,
-      "atr": 11.98,
-      "volumen_ratio": 1.06,
+      "rsi": 48.96,
+      "atr": 11.78,
+      "volumen_ratio": 0.9,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 276.02,
-      "kursmaal": 335.92,
+      "stop_loss": 268.07,
+      "kursmaal": 326.97,
       "forklaring": {
         "positive": [
           "Kursen ligger over EMA20.",
@@ -345,62 +366,16 @@
     {
       "ticker": "AMD",
       "navn": "AMD",
-      "dato": "2026-12-01",
-      "kurs": 463.7,
+      "dato": "2026-12-02",
+      "kurs": 457.75,
       "score": 25,
       "signal": "Svagt teknisk billede",
-      "rsi": 46.76,
-      "atr": 42.68,
-      "volumen_ratio": 0.64,
+      "rsi": 46.0,
+      "atr": 40.89,
+      "volumen_ratio": 0.5,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 378.34,
-      "kursmaal": 591.74,
-      "forklaring": {
-        "positive": [
-          "RSI viser moderat positivt momentum."
-        ],
-        "negative": [
-          "Kursen ligger under EMA20.",
-          "Kursen ligger under EMA50.",
-          "Der mangler volumenbekræftelse."
-        ]
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "navn": "NVIDIA",
-      "dato": "2026-12-01",
-      "kurs": 156.67,
-      "score": 18,
-      "signal": "Svagt teknisk billede",
-      "rsi": 41.76,
-      "atr": 12.09,
-      "volumen_ratio": 0.63,
-      "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 132.49,
-      "kursmaal": 192.94,
-      "forklaring": {
-        "positive": [],
-        "negative": [
-          "Kursen ligger under EMA20.",
-          "Kursen ligger under EMA50.",
-          "Der mangler volumenbekræftelse."
-        ]
-      }
-    },
-    {
-      "ticker": "VWS.CO",
-      "navn": "Vestas",
-      "dato": "2026-12-01",
-      "kurs": 176.8,
-      "score": 15,
-      "signal": "Svagt teknisk billede",
-      "rsi": 45.5,
-      "atr": 7.53,
-      "volumen_ratio": 1.4,
-      "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 161.74,
-      "kursmaal": 199.38,
+      "stop_loss": 375.98,
+      "kursmaal": 580.41,
       "forklaring": {
         "positive": [
           "RSI viser moderat positivt momentum."
@@ -415,16 +390,38 @@
     {
       "ticker": "MSFT",
       "navn": "Microsoft",
-      "dato": "2026-12-01",
-      "kurs": 475.46,
-      "score": 10,
+      "dato": "2026-12-02",
+      "kurs": 476.54,
+      "score": 18,
       "signal": "Svagt teknisk billede",
-      "rsi": 34.36,
-      "atr": 15.98,
-      "volumen_ratio": 1.16,
+      "rsi": 35.05,
+      "atr": 15.56,
+      "volumen_ratio": 0.77,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 443.51,
-      "kursmaal": 523.39,
+      "stop_loss": 445.42,
+      "kursmaal": 523.22,
+      "forklaring": {
+        "positive": [],
+        "negative": [
+          "Kursen ligger under EMA20.",
+          "Kursen ligger under EMA50.",
+          "Der mangler volumenbekræftelse."
+        ]
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "navn": "NVIDIA",
+      "dato": "2026-12-02",
+      "kurs": 151.72,
+      "score": 18,
+      "signal": "Svagt teknisk billede",
+      "rsi": 39.79,
+      "atr": 11.72,
+      "volumen_ratio": 0.55,
+      "macd_kryds": "Intet nyt kryds",
+      "stop_loss": 128.28,
+      "kursmaal": 186.88,
       "forklaring": {
         "positive": [],
         "negative": [
@@ -437,16 +434,16 @@
     {
       "ticker": "ORCL",
       "navn": "Oracle",
-      "dato": "2026-12-01",
-      "kurs": 109.23,
+      "dato": "2026-12-02",
+      "kurs": 107.19,
       "score": 8,
       "signal": "Svagt teknisk billede",
-      "rsi": 42.66,
-      "atr": 7.68,
-      "volumen_ratio": 0.72,
+      "rsi": 41.28,
+      "atr": 7.49,
+      "volumen_ratio": 0.71,
       "macd_kryds": "Intet nyt kryds",
-      "stop_loss": 93.87,
-      "kursmaal": 132.27,
+      "stop_loss": 92.22,
+      "kursmaal": 129.65,
       "forklaring": {
         "positive": [],
         "negative": [
