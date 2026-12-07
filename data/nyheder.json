@@ -1,23 +1,31 @@
 {
-  "genereret": "2026-12-06T01:17:29.665991+00:00",
+  "genereret": "2026-12-07T01:20:53.754662+00:00",
   "antal_aktier": 19,
-  "fejl": [],
+  "fejl": [
+    "META"
+  ],
   "aktier": [
     {
       "ticker": "NOVO-B.CO",
       "navn": "Novo Nordisk",
       "nyheder": [
         {
-          "titel": "NVO Stock Price and Chart — NYSE:NVO - TradingView",
-          "kilde": "TradingView",
-          "dato": "2026-12-04T02:34:42+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vWUdKazJfWDVVMC1fTVJOd19xY05lc0RtZ0ZqekJENUtIZXdLcWlqSTZXQ3BFa3VFRkV1Q18ycWVOTzVHYjVJYXBGTEZFdU5ZYUtEdi0tQWo?oc=5"
+          "titel": "Novo Nordisk (NVO) Stock Could Be Undervalued Despite Its 55% Slump - Yahoo Finance",
+          "kilde": "Yahoo Finance",
+          "dato": "2026-12-03T20:12:05+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSXJTdVZtTy02ZzlLekhBTXU5WGxjb2xKWFNOZC1KclJYSGF6ZlM5b1ctN0xMNGs5cXBkQUVfYVFKbTY4QTluYWRqUHN3RXZJYS1YOGJGSzZrMl91V291WWc1RkZ5d1N2LUpVOEFWVFdmR0lmOXhSamF2RElzeE9QQXMtX1F5dUhYRmJWWXVFLXJ1ZW91UDlwRQ?oc=5"
         },
         {
-          "titel": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy? - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-12-03T17:22:40+00:00",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOajZzX2NibjhmWVRXbXRvSFhONTBVTFNFX1JmS3Z6NmZXdFpPTExQZEp3MGo5eml5NjFKbTNsT3lkS0hxakl5NFczSUlvNXZwS080V0J6ZlVnbEtkdTdrQTIyRG51MW5DeGR6NFJJMjRDQXRCUUdsRVlTT0UydklrWEhuUmRCVDhqQU9HWGdDcHFjUQ?oc=5"
+          "titel": "Novo Nordisk A/s Stock Price Forecast. Should You Buy NVO? - StockInvest.us",
+          "kilde": "StockInvest.us",
+          "dato": "2026-12-04T22:46:25+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tcmlybkwtTllWRDh6MElOeERXdDNnWTN0Q1FqRDdTM1hkcGc4UlNaTGpiS2RhajR1ODdlaUZDckFWaFJTUTNN?oc=5"
+        },
+        {
+          "titel": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy? - 24/7 Wall St.",
+          "kilde": "24/7 Wall St.",
+          "dato": "2026-12-03T17:22:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNThNWTdNOXpmZXdhUWRJUWZYV0cyRWF6QVNLdXA3YkhPcG5Eb3c1RndLRUloWVVBOWFNaEhqemg3NURJZEhJb3VORldxb0NyOE1STDBSb3NwdjRISHhKRGlGRDd2RjhYWnhLdGdISGJKN1JsLS1DWUVvOEwzZlE2LXlCc0h4Qms2MlRjQkRMNzA4SUp1bmpwaFYzVGRnZ3ZtTHZmRVF3U2U5RFMxc0Y4aGtyNU52LWpMai03WWlfUHdFNVU?oc=5"
         },
         {
           "titel": "AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy for 2027? - The Motley Fool",
@@ -26,16 +34,10 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMngxUEdDeXJkMmxLTGROcERUMk9VRWJfUGxiTGlNX1VVY3BuTUdKUGpSVU4wTlJRcVMyY0MtTXBMSS1saDVsWk5LZjk2cGxPRW5OWUtUUDk5VlZFX1FwRXV3b1JfMXllMUJUSWkwQkgtOFplMHk2dHc2dGxlTHVpWnlKcG82bzBnYXRKdXgyMDBNTkNZZHBQWXJXQTVPaXl5XzdmQ1E4MTlKSXZMWlhRN3FTREpNT3NUeWpnV05YX1B2TkZoY2c?oc=5"
         },
         {
-          "titel": "Prediction: Novo Stock Will Be Worth This Much by 2030 - Nasdaq",
-          "kilde": "Nasdaq",
-          "dato": "2026-12-04T00:15:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSHZReVBzOHhNRF9XX3BlOXBmbzZ3ZUZRTnVWTTVSdFZ2Q2NnMjFONVoxYmZTUUJKenBZU3lTcDhiX1ZZMG1wODRucmtYdVhSX2VhWHUzM2x0a3A3VDE4UXRFNkg0Y1YyRnZENGZseUpHajVjeVhHdjBrdDUzbDRlM2pUYw?oc=5"
-        },
-        {
-          "titel": "Novo Nordisk Announces Fresh Job Cuts in Denmark Amid Intensifying GLP-1 Competition. How to Play NVO Stock Here. - Barchart.com",
-          "kilde": "Barchart.com",
-          "dato": "2026-12-03T15:50:57+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTm5IVm81dzZ5SDA5dl9LNGpGWFdmX0ZMYXBVZDZTWXdCb09RTThfbUl1NDJXVVIyeEhIN3FyLUJxRkVXSUlESzlzYXhVNURYM0lYNU9xQ09qY3lPZzRybGhNcFZKMHVxR0MwNVFkMklzd0ZRZlVGMGhyUkZ5QlZTU0h1eGE1YVQ4c3hIQnFGM2hPUHNrTUxBVE5kaU1sSUhQdFRYMV9Ia2dKd09DMHZfMldJdy1TLTlKU0ZuUVZwZkhGYW5xMU9iSEppR2RrY2RBdU9wQkxCejZWSWdOb2doQzVrWTFzS0I4ektJ?oc=5"
+          "titel": "Why is Novo Nordisk stock rallying today? - Investing.com",
+          "kilde": "Investing.com",
+          "dato": "2026-12-03T09:23:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHlNenRfME1ZZGlFbEdOdWJCanRxejhRRk1pRjZlVW14dVluRVoxS2VwM05QSUQ2ZXZMR2dQb0c0eGhIemROTWktYkNXZEVNOEpIaVlvRnZaMUVSMTcza0pzMnduSzFvNXgxbzhGMGl3ZFRJa21QNjZiRHZpZEdNaHN2TjBXSy13SFBzakNfdkxIa08tY0hFemVrMnZId1JtLVF4YQ?oc=5"
         }
       ]
     },
@@ -92,22 +94,22 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZndKbjVFRGZOa2ZPcVgwelpteTJVanEtMUJRUXpfS3U4VnR5cjBGd1kycTR5cWhwWGJuV24xT3B2U1ZkRTgtTFRpR0NnMWt2YjcwM241cGFPeU9WcTd6VFdVdmJrMWhmR1o1c3NtVDBwNXlZck9jb2NVWWxoVFg4YjVQRnRpd0pKRWVDd0syaUc?oc=5"
         },
         {
-          "titel": "Ørsted A/S (ORSTED.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "kilde": "Yahoo! Finance Canada",
-          "dato": "2026-12-04T15:51:24+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85WUI4N0duZTRSWXpLdjEyYXh5Q3lhZnZ1RHNTN1lYWHVVajgwZWxJLTFoZGItVFVhSW13aWY5elRzTzBmRzNtb0RoX2pVV1Q5aW92ZGJtdW8?oc=5"
+          "titel": "Ørsted A/s Stock Price Forecast. Should You Buy ORSTED.CO? - StockInvest.us",
+          "kilde": "StockInvest.us",
+          "dato": "2026-12-03T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VM05zN2dRYlM1ZXAtblVBbjk2WVZYdmtuaVhZLS03WjEybjBqY1JVRXlhTW1Ubk5ZT3h4TkxIeGphY252YnNXaE5meVZqeWM?oc=5"
         },
         {
-          "titel": "Why Ørsted Stock Is Back In Focus As Europe Pushes Energy Security - Simply Wall St",
+          "titel": "Ørsted (CPSE:ORSTED) Stock Forecast & Analyst Predictions - Simply Wall St",
           "kilde": "Simply Wall St",
-          "dato": "2026-11-29T08:08:58+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVXhBTVJOWWFfbjJxWE9iMENuelF4c0dKVGtNYWdGekxEWkNqQ0RPTXZraF91VHZzQk11X1ZxOU0xVDdoamR6MGg4emtPRXREUkI0QTgzMTdiSjdaWGlhNENHWXVwZHRnWUVnU2xJUEI0VF9UTkVlT243VnFWSDUwNDdySU5DQ1MybFZrcFZUU2Q4R2FFd0dYN2JpRGJKdzlKRXRjaEZwTGtqSWFESUtFT2lpS3MwcjRSNnY0a3ZtMGh5cV9tZmsyNTEtWdIB0AFBVV95cUxOMmp1LXpWTlFkcDFCSFBSZmtqSGpCN3lLMndYX08zbXNaRkFPLWJmLU1ialJOOXlTVUcxWUdkbG4zMkRzZFJqLXZfMlpYMTVhTnJVZ0JKSUgyRnJwbFhEdWxtSVhqdDNyeHFjVTNZeEhUUUNaSE82a2JDZmpkdVZZNVdxU1diOGpxQVJneVlHMkZLbmVUVzFzY2dyUWJ6enVOZGEycEJrdk5oMkNyVElJXzZuR0dTcG1MdG1WcXc5M3NWVUFFRnZMSUE0U0psVUFq?oc=5"
+          "dato": "2026-12-02T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DZDk4N184akJ5NGNtTENWQUtMWGpWajRrWEREc0tvLTVHOUFuMFNocmNnZWI5MFY3a2RRRmpibDdrWWxpVmVSaTh4ajlvSTVVcDVJTjRlZDdrelpSQXFBUHU3MXctZXpMUDJvQTVEdGRZTUp4NHdTT2J0d3k?oc=5"
         },
         {
-          "titel": "Are Renewable Energy Stocks Poised for a Comeback? - Morningstar",
-          "kilde": "Morningstar",
-          "dato": "2026-12-01T06:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOckNFZl9KQkRtRkFlTXR6dzBjTnc0VTd0MU8zUEhrWVdQbU5pMXp4ZTFnZDBpc2lYOEMtRkxwTFRzRnA5MXBXRXp6U2EzTkNIT3BLT2N2eFgxYWU0QkwtZU92TF8tYy1UM2hOUGpjSk05YXY1Q19lU3QtMnVNTkdzd2ZTbHB6ZklwaEMteWZQcVo5Zw?oc=5"
+          "titel": "Ørsted A/S (DNNGY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "kilde": "Yahoo! Finance Canada",
+          "dato": "2026-12-05T15:18:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53dmhBMEdfeGtyalJHX2lHRFRaNUtjbUlaa0FiaW1obllNWl9uVnJ1UmkxWTN3bVhMeDMzTDBoUlQ4LVl6VzFpb0YyekRRSURvOWVN?oc=5"
         }
       ]
     },
@@ -128,10 +130,10 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFltM1MwN3pvQmtSY2dyT3IzemxCOFAzV2JqS21EeGpFZmZHNHg5Q0dXeTRVQTFHb0Zjb19Sd2dic25FTjNqYldlcGVrSXZfWlVYMUMzQVMyemQzQlY3VXd1aW9DRDR0Rmw5VGJSOVlSZWpfTzl1S01YeHE0R0V4dnlqanhyZllZVFdXNDhWd3AwSmR1ZEVCS2ZjQ1lsNFZ1T0I4MmhBU0Vha2lTbkE?oc=5"
         },
         {
-          "titel": "Citizens begins transport and logistics coverage, rates 2 stocks Outperform - Investing.com",
-          "kilde": "Investing.com",
-          "dato": "2026-12-01T11:53:26+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDNDazFERExjbjVEODBLTEdNMXBmOHNwTVhIRk02NjBxbVl0R3RhWWhGNnF5b0trUHZnbndXWkMyblZBaDN3ajNObWNRSjNIelZjZjNzY1VsZGIteDBwN0tiT0cwVXdaWDg3ZW05Tm9GUFZ3bzUzc2I5QU5LRDNsRUNWWkVGcnlqV1ZScHdxcF94OGktMDFJLXQ5WnBCTzVFRUZFeDlLR21oQmIxQmRQdk5ZejVFSzFERDQxVTlWQU5OSDdIbnEzc2xNYw?oc=5"
+          "titel": "DSV AS (DS81.HM) stock major holders - Yahoo Finance UK",
+          "kilde": "Yahoo Finance UK",
+          "dato": "2026-12-02T09:57:21+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QWmhfdW1HYWRNSzRvZ2ZsYW5kSVBrbEdrN21TUEw3V2V3Q3Y1VWdnYzRvYXNLdUYwQkZCMnk2cThObGRPeGNld1RKYkM5N2FSY1VxWjkxNUpudjBLMmZwQw?oc=5"
         },
         {
           "titel": "Maersk Stock And 2 Logistics Leaders Built For Supply Chain Shifts - Simply Wall St",
@@ -154,26 +156,26 @@
         {
           "titel": "A.P. Møller - Mærsk A/S (MAERSK-B.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "kilde": "Yahoo! Finance Canada",
-          "dato": "2026-12-05T12:05:45+00:00",
+          "dato": "2026-12-06T08:55:36+00:00",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VMzFmVDFkZTd2cGZ6cEkyVHBIVHJabUxSem5vcktZMjNkOHF5OUZHR0NYTGkzTUhndFdpVW5fMlBEbjdYeXNjUVRoMGF5S2lfMHFtdVhySm5NRjQ?oc=5"
+        },
+        {
+          "titel": "A.P. Møller - Mærsk A/S (AMKBY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "kilde": "Yahoo! Finance Canada",
+          "dato": "2026-12-05T18:54:18+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QTHRLTXJOVTh0enI5LWxYTW9lNm9vZjRGSGdDQnVza0Yya1BOeWRrY21BV0pyMEE4MXZ6X1dHRGVvbjVEZ0xRS3NvMzNyUkM0ZW44?oc=5"
+        },
+        {
+          "titel": "Notification of managers and closely related parties’ transactions with A.P. Møller - Mærsk A/S shares - www.marketscreener.com",
+          "kilde": "www.marketscreener.com",
+          "dato": "2026-12-04T09:45:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWU90bkxyb2ljU1hEc21xU2NnX0xBLUFiMnhEelFjZVZLMTRuMDVOTWNOT0ZlbGw0ckNWcmRjejhCd2RsdlZ5VTh2UERNallqWUh4U1ZYU2FqQmQ2S1NqWHAtSldsR1BBRjBOdjF6dkN3b3hmU21iZVJIX1Y1dm0xbERPS1laNG8yZVBONlVuQjhrc3U1VENWNWNjNDI5NURYNk43VzhUMWl6eWJra1BBb2pMWUVFNlZJMVdUTEM1MXFBdEp3d19CQlZGRHRqNTdwWjBSaTF5cVNhSzlWcFFSTkgxZw?oc=5"
         },
         {
           "titel": "Has A.P. Moller-Maersk (AMKBY) Outpaced Other Transportation Stocks This Year? - Yahoo Finance",
           "kilde": "Yahoo Finance",
           "dato": "2026-11-30T13:40:04+00:00",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkQ5MGhuTW5WUGMtTTM2ZkVaTGxWOFZGektfN0FjZHlKUXVQQWwxN0ZuZmxhdDZkQWMxZkpNdnpKNlVRSDduejRmWjJlYnl4UjBOSVBkTTZ6NFZma2RPRm1fVDVMaWpHV1pMSUhWWHFGVjZSUGNNMGE4eE5uOEo1bkhRUjU2bGpHZk1lU1lnTFRnSktvUnRPVmdjQQ?oc=5"
-        },
-        {
-          "titel": "AP Moller Maersk : Maersk Marks 75 Years in Thailand, Celebrating a Legacy of Growth, Trade and Partnership - www.marketscreener.com",
-          "kilde": "www.marketscreener.com",
-          "dato": "2026-12-04T06:15:10+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRW0tVlN5UFg3R0liME94MDlYdXJTWEUzc29xN0dad2o0anIzLVB6SnAwc096YXJuSDlkanNiV1ZtV0M3QnZqc0I2aFhDenN6SHNuZU9LaFhDOGZ0TW9Wb1QzaHk5eTVNenVLaldzTEttbUJlcTZqTF9vaW53UVRqTGE3UHhCVjQ4SFQ4cjJyRHZTZDc2M3F6aEVMRlZocEo1Q2VRUldhRXpydGR6eFNJRXo1amZMdDVVM1NGdlBVWTRsYnZtZi1GZnhZQXI2bEp6VHlIN0JXQzk1eGVxNE5CLUpiRQ?oc=5"
-        },
-        {
-          "titel": "A.P. Møller Mærsk (CPSE:MAERSK B) Stock Sees Modest Fair Value Cut On Split Analyst Views - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-11-29T22:08:11+00:00",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXy1aby1vTmlFMG1OUThDNFh2VVVyUG1NaEZObTJGX1JybjNqT3lxODlEZzdJcjlTeWI0d29kbmgyRktiNF95blNYYWFVSlkzTDNCQngxc29qVkRjN0dkcXl4TzRQc250bW5SeFExT19ELWp0Tl9lbmpTb2lwMWx3ZkxnbjZKZw?oc=5"
         },
         {
           "titel": "Maersk Stock And 2 Logistics Leaders Built For Supply Chain Shifts - Simply Wall St",
@@ -188,34 +190,34 @@
       "navn": "Danske Bank",
       "nyheder": [
         {
-          "titel": "Deutsche Bank Aktiengesellschaft (DBK.DE) stock price, news, quote and history - Yahoo Finance UK",
-          "kilde": "Yahoo Finance UK",
-          "dato": "2026-12-04T22:55:09+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SU3QzVXJjVVVlUS1XWTdxbmRkMjlZVGhDVUJlV3hUcDd0YWk3b2R2VDRndWd5YzUyNF9yLUlFcGN2S29ydGhKZk83SmVKTERWb0JFdw?oc=5"
+          "titel": "Danske Bank A/S (DANSKE.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "kilde": "Yahoo! Finance Canada",
+          "dato": "2026-12-04T02:15:48+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uNmNxczU3ZFpZUWNKbEMyVFRHalZJZmJtenlMVkIyQ3AtTFgxS0d0TGFRdUFGZ2pBYTZWczVOVXNqMXdPc0hDZGFSSE90ak5ENEwwR0ZKVEo?oc=5"
         },
         {
-          "titel": "Danske Bank initiates coverage of RaySearch with a buy rating, sees more than a doubling in the share price - www.marketscreener.com",
-          "kilde": "www.marketscreener.com",
-          "dato": "2026-11-30T09:52:10+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYXBWV0ZkbEdxUVhWSEpCQ0RfSXJMWmlNV1dFdE5PVTNHckNQNUd3Q0VpMGJSOUdCSmpnZWJfX0t5dVMzU18teWxiUEtQdE9DMUgwZ1dad1l5RVVmbjJRN2kzbUJqanBZUW5CWmhfMU5ZczhFaFRTMTVhMnR0UzZxZmVHMW56eE5CWHFPRkFIeUtoSlRkM2ZXelV4TVozeGlGSHY4UlhlTE9heWpUNWt6YUVhSEc5TEUwb09TNDZDLXpVMnJXMzd4ck5ENzJ0Mjh4NXhOTjVNeVcxVW9LdmdzQTN4V2F2QVE?oc=5"
+          "titel": "Danske Bank share buy-back programme: transactions in week 48 - StreetInsider",
+          "kilde": "StreetInsider",
+          "dato": "2026-11-30T09:14:36+00:00",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRXRCOE4tdE44eWNlbm5PRm5sTUxhblZpSmpSVzhySTB5cGlqd3RKbzFwd2VsQXdEbTlKUXc2YVc1bDRjU1h0NTcwVE9iajZHcHBPVzh4VXExRG5tWjdmaTE2QjFYNVF6eXFYaDFPYUd4bkc5MFB5Yks0cTRLcDUwVnM4MXg5QmZRVW5kd21jcy1QVjNDZ3VIWGJIZl94enBNMDUxdUY2UHd6WlA3SEtuN2pvdlIyc0VxUS0wTE5naw?oc=5"
         },
         {
-          "titel": "Equities: Renewed uncertainty clouds AI rotation - Danske Bank - www.tmgm.com",
-          "kilde": "www.tmgm.com",
-          "dato": "2026-12-02T10:46:49+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUlBGbjdLMHVaeC1WWlhRQUlFTVNQeUQyRWtkRHBid21qOTl4M1RaUGtNN2ZiWGhzclNaTDhfVnJlaUdxRWhYd3ZaWVRKWTJPODVXWGk4LUR6ZTNZUFJJeVl0VW5OWER4RkluTnhlNmx6bnd0WFVhUTZkaWpETFNBelB3YTlsSG0wOWFWanFXVy1yZENHRVJzSVpyQndIOWRZX1RqSFF0OUE2RXBpdDdjc09wd294cHFIUFNiVzJmSlVwS1E?oc=5"
-        },
-        {
-          "titel": "Equities: AI rotation faces renewed uncertainty - Danske Bank - FXStreet",
-          "kilde": "FXStreet",
-          "dato": "2026-12-02T08:35:31+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGZWcHJhOVBvNEN5UVpKVjFpUkhBMUNYbTVOaUpNZFZVaTZTYkYyVElMOVRQM0VwcEtUM2ZQcklwOTdRWTgtVnd2S2J3NTdxRmFJWlVzM1ZiWWVGcjRCYmFPOWNNajFXejk3YzVkcWxINjk3VDdJRGpCcUJzRDR5V2dNOFdUbW5hbmZVbm9WdktBSWxEdXp3Q0tyYUlUNldicWRn?oc=5"
+          "titel": "Keefe, Bruyette & Woods raises price target for Danske Bank to DKK 430 (420), reiterates outperform - BN - marketscreener.com",
+          "kilde": "marketscreener.com",
+          "dato": "2026-11-30T05:13:19+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWUZveDhWbzhVTUV2UXk5RHVtV0lyRkt0TmV6TkY2MUdlSDFmMW1nUGJ1NFdxWVQzaHJMdHBTV1lXYmFKbThWVTI0Qm0zLXEyNUcza0l5ZTJJOGsxeXYtbXJMSjdoRlVaTUJxenpQYkJrNXFqZjZqTi1TTXc2SHBoOEoxOEoxN3lyUk9ySDRpdUE1d3dOeTlmakdGZU1lOG04QmdPbENmenZsamotTDluNGpXZkV5UnZJZjRTdzZraTRUd1MxY0NEOGNBZXdHd19XU2lmaTBxdEJRQnA0S29n?oc=5"
         },
         {
           "titel": "Goldman turns cautious on European banks as capital returns diverge - Investing.com",
           "kilde": "Investing.com",
           "dato": "2026-12-02T09:13:35+00:00",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdWFtMzQtQWNxME85TWJxNkVQYTJKQkNDeEI3TW9JQzMyS0wzaV95c3Zya051NGlJWHRfWEFNaW9TZF8zcDhaRFRIR3hiSVdzV0FxZkVoTlByWWwtc1lON3Q4UXdoUW1WT0RpcTJUU19SU0hPVjNfcjY2cnlMc0lGaENDVVpZWV96dG1sVVpkWFlNYjJIYTk3bnAzT1pETlFyd2kwTVdPX2xGRC1LWmc2QXRkMzRuTWpDdlh0by1aTjBwdw?oc=5"
+        },
+        {
+          "titel": "Equities: AI rotation faces renewed uncertainty - Danske Bank - FXStreet",
+          "kilde": "FXStreet",
+          "dato": "2026-12-02T08:35:31+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeGZWcHJhOVBvNEN5UVpKVjFpUkhBMUNYbTVOaUpNZFZVaTZTYkYyVElMOVRQM0VwcEtUM2ZQcklwOTdRWTgtVnd2S2J3NTdxRmFJWlVzM1ZiWWVGcjRCYmFPOWNNajFXejk3YzVkcWxINjk3VDdJRGpCcUJzRDR5V2dNOFdUbW5hbmZVbm9WdktBSWxEdXp3Q0tyYUlUNldicWRn?oc=5"
         }
       ]
     },
@@ -230,10 +232,16 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY0hmbmpLQmEzWmhVV2tfOGdBMTg5djBnbnhLZ2g4NlVDdXdiY1NVUVNMZUJpb1F1OHA2SjM4TGdDdGNxbzFrREtyVjZnUUI2TTZ5bG05M0d5OElHajFDM2pxN1ZUbXVnRWhib3F0NERQa01hRmJqNVdwN3J4Q1RMNUxB?oc=5"
         },
         {
-          "titel": "Transactions with shares and linked securities in Genmab A/S made by managerial employees and their closely associated persons - StreetInsider",
-          "kilde": "StreetInsider",
-          "dato": "2026-12-02T22:23:12+00:00",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeS1DOE91dkF4aUJIcVFYQzFBRFQwUWtZTVoxTlNnRXVJQjVYVTM0SWRIWEpPbnFvUWxzT0dVN1hndGMxaHo4bkpzRlFhR21nODlvYkRvT0Y1eVZLcWo3aGlEYWlUM3B6SUozZFQzODZPd08yQXlVU3BPVmJ4aEx2NDRNN2NwSmc1RHl0ZVdRNkl1RGVybU9FX3BuckVvYnlaaU9Ga193RVE1U1lFQm84YlBDYXZndVJ2NDREdDN0TzY5NXdhT3prMzA0cUVaemRCeWtTV21jb2c5dVJNYmxIUUpmQURXUW5rZjB2MUUxa0FnUVowSi1NZHU2RXBrRHVLRmxidUVYZmVhZGRLNU5PY0V3?oc=5"
+          "titel": "Transactions with shares and linked securities in Genmab A/S made by managerial employees and their closely associated persons - Yahoo Finance",
+          "kilde": "Yahoo Finance",
+          "dato": "2026-12-01T22:57:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOC1nVkJzQXhRU0JMTmFsdXVGQ0JqcmZrZkFWcUVKQmpsZ1FYekZwX1RhMXJ0eERpNnZqNzV5YlMtTWZUa2E4U194NG93aTM0QzA1b1hmVWUyVWJtTmtqYXZWZFZjMExmU0JLcmZ6NVNJU3BEYnBBVWMwdjdKbkVXRFhBUnhJUXFDZVBpWklNODV2ZG54ZGxnT28tN2lLVGhZQmthU0lwMDVFZmJxNmc?oc=5"
+        },
+        {
+          "titel": "Genmab drops on plans to delay FDA filing for AbbVie-partnered lymphoma drug - Seeking Alpha",
+          "kilde": "Seeking Alpha",
+          "dato": "2026-12-04T18:31:27+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQak9QR3Vvd3hUeUJYREY5ZG9qTVMyZWpYN0t5a0EwQ0tfSkd3TlB0WWtZUkIyakNOOHp2S05Rbm5qNkI5RDFMZlpFM2xyb3R3S2xyRWFwVWR5TEV3WncyanF0X01wXzF2LU1tUEM0SEZkX29qU0RzcGpzVTlSU3ZtSW1IallFS1FBc1E?oc=5"
         },
         {
           "titel": "Missed Genmab's 95% Gain? Here's What Investors Got Right - Simply Wall St",
@@ -244,14 +252,8 @@
         {
           "titel": "AbbVie, Genmab delay US filing for expanded use of cancer drug - ETPharma",
           "kilde": "ETPharma",
-          "dato": "2026-12-05T02:19:11+00:00",
+          "dato": "2026-12-05T02:38:30+00:00",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVnExOGQ0WjlHOWw3YzVSdDMzTzkyOWwzQXQzSXc3SUNpZlYwa2UwblctLWh4WVdHZFZfVTFjYjRZcVRnLXVCX2p5a3BGcHZTWjB4WE9WeE92U0ZvWXJCOVYwSzVjSDVzcjNUU2c5eE4zT3pVN0xaaWZPeHEzRlBOdW5uRUdIV1NBWXhrNk1MR0NMa1VxU3U3b3ZFVGVIYU02YnB2d2s3TlNaeFp3YUdsYUVuYWNEaTZBNEY4dzBtRHBUQUxaRWpGYkpOVXJoZjBCNEHSAdcBQVVfeXFMTjk0LUhEcVlPNnRnM1E2bWczTkVaT3IxeHJRYk9hdGp0NW5fX2g5TnlkZ01maUo0ZlZqWllrQmJnNjlHeWV1X29MUEhIS3Z6cC1YcGQtWVlBNkVjVGQ4cExLdUxpTXQySjdZUEgtdFRxN2d5VUtzMVpZV2dqbkVNR1RCUkVvM2hHdTllTkxXUnNRQlFYbi1XYjRtWU83YXhkb3hsSXJ1ZEhibHJkMlM5R09TZGlJTWYydlEtQ0U3OE9wdkdHMDdHNE9SN2tHbzhPaU5POHJBRDg?oc=5"
-        },
-        {
-          "titel": "Genmab drops 12% as FDA feedback delays its lymphoma drug filing - MLQ.ai",
-          "kilde": "MLQ.ai",
-          "dato": "2026-12-04T19:01:59+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWFFSFRiMk5VOVI0OUY2alpKRTlNYjNLR2hjOXp2bVlrcG1zSmsxcUVXakVCODFzaDZIQzlXdURISjVtN2hCalhMdTRDcFJOUGNONllvUE0zaXREVUhkcTRBNFBaa0N3ekxaVUpzMkpNVGpxZFhPN0xEQ3FYNzFRNEY1ZWlzRFV5cmFiVA?oc=5"
         }
       ]
     },
@@ -296,28 +298,28 @@
       "navn": "Zealand Pharma",
       "nyheder": [
         {
+          "titel": "Zealand Pharma A/S (ZEAL.CO) stock price, news, quote and history - Yahoo Finance UK",
+          "kilde": "Yahoo Finance UK",
+          "dato": "2026-12-04T15:59:56+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIUW1YZ0kyVHJfMW1hMUd2a1JTYTFtcmdvMTBHbmFNM1VmRkNWODhrc3FrclhoZk45b0xqZ3hYN1dvNkZVcDU3MXl2UURjZmd1c0RVdkV3?oc=5"
+        },
+        {
           "titel": "Zealand Pharma CEO Adam Steensberg on obesity pipeline push - CNBC",
           "kilde": "CNBC",
           "dato": "2026-12-01T22:57:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFc3WHl0bms1cndLRlp2WGc1MjJFTzIyRU9DSEgzZ1RtSWpVeEJsV1ZMMzYwYW5hNS14VHVieHFISjR3R3k1cV81cGhucEMwdGtFZEhZS3BULWloSTEtTFdUZkZfcW5LLVEzMTlmMFRKVVFjM29XQ1phalNCZVdYd2s0OTE0WW80YU5fZ3pRWnBCbTliaVhmSmU2UGQwTnBLMFB5YQ?oc=5"
         },
         {
-          "titel": "Zealand Pharma A/S(CPSE: ZEAL) dropped from OMX Copenhagen 20 Index - www.marketscreener.com",
+          "titel": "Deutsche Bank cuts price target for Zealand Pharma to 275 Danish kroner (300), reiterates hold - www.marketscreener.com",
           "kilde": "www.marketscreener.com",
-          "dato": "2026-11-29T23:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFdmekFnU2twNDZDWEl2ekJ3LVdqcWJBM1ltU3dMNUpWRVUwQjYwU0kwdkRLbThpOTFZVzFqVDhUUUwwOW9wYVJvblVqQ3A0WHRMNjVGZ2NRQ1c1ZlVpSVlLaG5ma0Z1N0g3OWRCUDdienlpcDdmN1A2UzFmajlYRUYxbHowMmNLZDgtZTJPWi1FQ2Z4TUtFaXA0SjNmRVd0ZUlpbDhuRXRJbTV4cVFnMEdIeVZRZHRhLUE?oc=5"
+          "dato": "2026-12-03T16:44:12+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSkVjVFBfcnhnd3RCSWdBQXRaY0gtUXZmUHlOdk9MdDl1M2p3RHllTEJDUDNSYXc5MlhrLVEzbFVnNDNLRW1keXJmdkx5emRaZ3Q0TXBaTlFqMFRPUnhzbThRVWppQlhiX1pwaEltUVVfaERvOU54SGJlcjR0bXl1UmZ2YnAzdTIydFZyQ0loTVVTV3d6ZDBoUmpIRUZTUGhzRGJzSU9CQjRJVE16S012anNwUlhxQjZIcEp4Zl9FUkdFNUxZYlZRUkllaFRtOU9BUHV2N3Y0cEhhaXNJ?oc=5"
         },
         {
           "titel": "Zealand Pharma at Citi annual global healthcare conference 2026: obesity push - Investing.com",
           "kilde": "Investing.com",
           "dato": "2026-12-01T17:03:04+00:00",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ2NkaGM4T2VtMGlCWkVqRWZaV2pGczRkMWNOVUJrLWNUS0xDb0dQYlBNcTY5bzZlYXR6Q2FNMl9EZkYxTjJLaWxibkFJbi0tWWowZlZjYzZQVTh0TmMtelhTM1gtS3hVUGtTamRJeDNIMVd4MzRnY2prQXJwTWVHc0lKcHNFRVllREE3TzZHMlN4aHRsMld4cm1MTlRJejNxcnU3RG5wTEJLV2NiTG92UkgxRDctNFc3N2FDT1NfUGoyMk91bG9LY3pvNWI?oc=5"
-        },
-        {
-          "titel": "Physitrack PLC Concludes 2026 Share Buy-Back Programme With Block Purchase Of 33,500 Shares And Announces Intention To Launch Expanded €250,000 Programme in 2027 - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-12-04T08:45:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHpwdklRTEZtTjRXX0FhOEljbVFLTXBLeG8xMl8zUko0b08wUUptbnNlM202eUlGYy14cWhxdnl3aDNpV0x3QmFzbTFPdGVzaVM0a3c1S1JXWk9Fa0tYWi1iemRKcXFtbjFlZWNJSzZyamtJSnFlVDdRVzE0VWdfNzVXOWhQNl91akp4NGV4c2s3Qk13dTIzNlIzU2twOUR5cXc?oc=5"
         },
         {
           "titel": "Viking Therapeutics: My Take On Rumored M&A Interest From 3 Major Players (Rating Upgrade) - Seeking Alpha",
@@ -342,6 +344,12 @@
           "kilde": "www.marketscreener.com",
           "dato": "2026-12-02T14:00:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1VrMU1saFZRMjVucGprVWtIYnAzUlBHZlBQd0NJZUZsbkdHWUZzLThJd2JOU3BMbHQyYVc2Y1FGUEZPMTFhWjJWYjR0WEgxRmtxOGJ2VnlVV0x0V1NWX3pkT2ZvbkxhV3ctVzFXX3Q0Qmc5SzNKdW14OWswbFJHdm5sT0tUZU0?oc=5"
+        },
+        {
+          "titel": "CHEMOMETEC A/S (CHEMM.CO) stock price, news, quote and history - Yahoo Finance UK",
+          "kilde": "Yahoo Finance UK",
+          "dato": "2026-12-04T06:24:01+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GYV9nd1ViWE9Md2g1dWJpdG9BTG9BR1RORWxfNnpReUxGQmdMTGUxbUc0UUNkWmVYdTh2RlVGUGdtMkJQckhMTVV5SEVJQUVPbWpYYlF3RQ?oc=5"
         },
         {
           "titel": "Grifols parted ways with CEO a day before his election to Ambu’s board - MedWatch",
@@ -374,16 +382,16 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdzNuQ0RKUVlRSGw4YThkUExYS0drWUtLRlQ2V29WV3kxX1NqUmFkQ1ZlRWFoVGF6Q2tqU2lGcG1uUEIyUmV2U0pyNVdXc0hiZGVtNzR0Nzk4aXRsV01ieGpGTng0azBQTkcwaFl2QkV3UVdsX1NZOWY3NUlOdlJRaURvR0VDdTRRcWJnMENBY01KVG1MOUV0bC1FOWxNTEVZZnVjOW81UjU0LV9iZGxGSUpTNTU4RGg4V01LSHc1UHdHR1dZVHkyMVpGQ0c0cW9STXp3a3FUQQ?oc=5"
         },
         {
-          "titel": "Nvidia Falls As Jensen Huang Makes Surprise Appearance At Event - Investor's Business Daily",
-          "kilde": "Investor's Business Daily",
-          "dato": "2026-12-02T22:09:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkxaemZ0dnBTRHNMN25fbTJXZGFPSy1ONHVvTG95T2h1ZDAwd1BoLWx2UmQ3djZ0bUpkNHlNZU1obG1sRWo1ZWxvOVNtVUxwYmE4QVphQnpXNld4ZTdZb2FSaHVGQ0xRdXpBTGF5RkxnQVVSY1N3T1cxdm1iVjEzSGVhQVpLZkxuOVlrbG9nM2g4MmhPOFNoSUZqMDhQSFVoQWc?oc=5"
-        },
-        {
           "titel": "Nvidia (NASDAQ: NVDA) stock price forecast after Jensen Huang’s Senate hearing - Beinsure",
           "kilde": "Beinsure",
           "dato": "2026-12-03T20:30:11+00:00",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOG1jM3B2YUEydGVCVVhQSE1IVTdzNUphdURWOTl1VWJLZjVEalpMME1XSDhIVUFtTWdsck1ZT1Y1MGNFTG5lb2UyNnpjTm5YT2VJMWZIQVhXbkt4X1NNRU5Ja0I0YkNmZUNrWTNIcGpUUDFia21OaWg5SjR3REdIWTZVZFpRbDdkTmc?oc=5"
+        },
+        {
+          "titel": "Here’s How Much Traders Expect Nvidia Stock to Move This Week - Investopedia",
+          "kilde": "Investopedia",
+          "dato": "2026-11-30T14:52:48+00:00",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZngxUXFvY0YwUTBYTFY1ME5IWlJPTkVYU2xJZVBQR3lSa19FRVFkNjJuZG1qX0FDTU9zS0Q2YXFldVNlMjdLQzREc2ZSMGp5MjNPTTdFRmFsT2wzckdqRl9aNFJnRnlrMHlBYW10RGJrSkhINWJxZktoUmxUS2VhbHdRUjlWaWFEYXZUZmhVVEI5MDhvODM0bFhaZ2tnU0VMemdCQlZzTQ?oc=5"
         }
       ]
     },
@@ -404,16 +412,16 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjlqUm8xZUdQdWxvQVpoZWxwNi1ndEdheG9ERjM4ZWg4eF95dHRzWlNPYVNSODROam0tNXFoaUdMSExBdHpPZmpXWTZRUVZMUjBDcTZfSDNPZnRaR01QX3l1VGFXX1dIbUtrMFlKV0l0TEhCYkdRUWJoUmlUT2NXTWQ0dE5uRlhMUmRDYWF6dU9pdEcxZUhBb2xaTQ?oc=5"
         },
         {
-          "titel": "Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced - The Motley Fool",
-          "kilde": "The Motley Fool",
-          "dato": "2026-12-02T17:05:02+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZnlrLV9DUHRmUXZacHdaNkw1anVmVjhieS1Sd2RiYTJQcFNVT096WHBDMElLenM5WV8yMkhJTmhGWmJSWE0zaGYzazBXcGJUUkhIUkpoTUZxT0tnMVMtUGp4OWczOWp6eTI4TUhJcmdhRmt4aUpkbWg2REZiUzZYR3pYV3VsOW9DRjhjR21qWkx6MVR6VDlYYUl1YnZvNkdpb1NPUklUekQ4Z2NoLXhQVGdMa0J2UGdNdzVxSGZTRzM?oc=5"
+          "titel": "Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX - Investor's Business Daily",
+          "kilde": "Investor's Business Daily",
+          "dato": "2026-11-30T21:04:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Tm1OMS1ZX1NwVUwwOTloUHJVZTFKUFVsc05IZjVpc0pMWnFVRzlRcVZvVFhHQ3JCSVpEWXVIQUpFblptMmdOVVhTLUdndVk4dndFckhZOFVzdVNNcXBDdmNZTDhuSUFwcjlFcU4wQXBJdVBKRVc1MmRBYw?oc=5"
         },
         {
-          "titel": "Tesla Is Up 18% in a Week. Can TSLA Stock Hit CLSA’s $520 Target by 2027? - 24/7 Wall St.",
-          "kilde": "24/7 Wall St.",
-          "dato": "2026-11-30T15:55:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlMtV0F5VF9waEVkeVVuUUdReDJaV0lpUFYzOUZ4M1NMNUJUX2FZZkNRNm02RldwSzJXSFNhX3FYVFhzMDlERC1tQjE4SGxPWHlVQ2NtNDRUbXJmMnEtSEhtR1JhRXk1TXNhNURqU1RoTklGclI1UUVXTlRzZ1BkNTdpekNTTE9kZ0JzckdLSnNXVnJtdmh4ek1LbnJuOFVNTDYxSUhMNDh6d2NaOWNCdTRn?oc=5"
+          "titel": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares - The Motley Fool",
+          "kilde": "The Motley Fool",
+          "dato": "2026-11-30T02:05:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONUwxWUstQXBfVWg0b0VMYUw1NFc5WDRyN0JwejVVdi0yaWhwdHZGQnNxRC1vR3k3VW55YXRnYklBQTFrMkZ5c1gyWGJXUUpNM3BUTHI4c3k4VkJKWkZGOTN6cmJSUVBmQzIteWQ3ZkNoSDR1QmJzb081bXU0bEx0T0k1YnYtaEd4QmpiMC0xSUI2SWUycWdVcHkwR1pkd0tyYk1fRkpybF9XZlh6UkhrTjh3eS1TV2FjdkFnZVpnWE5uVkRSaWY0MFVsaUN6RHUtUXQ4RTB3?oc=5"
         },
         {
           "titel": "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check. - Nasdaq",
@@ -434,28 +442,28 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWThrTmRmeXVjczJ0RlplemJVMUpzZUxMR0FLcnFjT28zbWNNRmd4SjFoWGtvYmZaUHdzamp6bmhsOUJQV2t2R2kzQlpycmt2SThuZmt6VnU1a2FKMlE5S0t1MHBhcDBQWG9nNmY4cTVhd0NNTFBCTEhjRThuZzM3N2RvbVBCOHVMdXlUcWVBd3gzMms1?oc=5"
         },
         {
+          "titel": "Apple Stock Price Forecast. Should You Buy AAPL? - StockInvest.us",
+          "kilde": "StockInvest.us",
+          "dato": "2026-12-04T22:17:26+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VbENZRW0tMHdrVVp0RTNab2E1c05HeC1Ca3EzUmw2bHp0NGJzMG9RNG9kQ0FxaFlSU2wzbzJoR3JKQmZtbjVBUQ?oc=5"
+        },
+        {
+          "titel": "Apple (AAPL) Stock Price, Quote, News & History - Benzinga",
+          "kilde": "Benzinga",
+          "dato": "2026-12-05T00:58:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LRkJLa3dSOVhLRkpkaGFNSERXMHBacFFwZHZiUm01Sk1ReUFIMEJ1QVJmTzNlT2pZdGN4MWtZSnhadnIteURWSWpBUQ?oc=5"
+        },
+        {
           "titel": "Apple (AAPL) Stock Forum and Discussion - Moomoo",
           "kilde": "Moomoo",
           "dato": "2026-12-05T06:28:50+00:00",
           "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWXdpN05VelloOGN3WGxMcWd0X1lIdHQxZmJLLUZWdXl0TjU4S2MycExtUFBTM3JPRzRSTDFaX3EwaDFpakVvT3VKc1Q3MHREbDFqUEJkWEZrMTFUUm1OcHhsc3FkUXdMQUNmVUR0XzVCaXVGeHQ4WkZmVmZxT2YwYnByYkQ3ZUpmcUlJOE10TWFxYTdRQVFKaEtTTk9zclVwaXIzYmpMS1hmTDFhRjAtNy1MZ0k4dU5raGwyUEJEQ0ZDbFZXTGRKaUtORUpjLUZVdEU1THhoc3hUakNWdWhBYl9icnZtSHlHS0FzNVpHbE9NTkFkSEVYUE55azdLZjNhS1JVUEpFal9jTC00NDdYenJIeHRPdnE1SVdueFRsdEtRd2pH?oc=5"
         },
         {
-          "titel": "Apple (AAPL) Stock Sees Modest Fair Value Lift As Analysts Split On Margins - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-12-02T00:15:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQV9wVFdyT2VvSVF3TGs5UW9tRzdCWHJQN3p1VERqUk4yNkxvV2JDOG00WkV1TmFCZ05KYkJhQjFLdGhEYkpaR0twX2tVbURZVC1vU0wyQWg0Mm1PN2loTzc2U2FyRWlFT2MyQ0hnS0JnOUk4UzRvNkhhU2FGdF9OMU9BdzR1RFdPaUdMTUtFOUN0Rjg5dGtvSg?oc=5"
-        },
-        {
-          "titel": "Apple (AAPL) Stock Forecast & Price Prediction for 2026, 2027, 2028–2030, 2040 and Beyond - LiteFinance",
-          "kilde": "LiteFinance",
-          "dato": "2026-11-30T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjhTSUdRdzFBRjRyeFFZUS1oRU1VWlpUa3hVYi15dmhad3BudXpNNXVOczUzUV9XN0ZlYkFmc2t0Z2Jna1BoOVBlWVd2Q3lOX1pmRjZ5Y0FRblcySjlYaERjZ21sWl9samhoZUFpUWFTUEZPLURyTjBXMUZuNU9LQ21jQTRtaF8xaVQ4bGRxMmFuRm94ZnV4QkxkSDdzQjlE?oc=5"
-        },
-        {
-          "titel": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar. - The Motley Fool",
-          "kilde": "The Motley Fool",
-          "dato": "2026-12-04T12:35:02+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUzU4SmQzUklZY3U2cTFpazlRNmxOMHVvUEtyWTE4VXhHMG9mcndoMVhsRFZ6R1d6YkhqYmtlOWswODk3MnVrMERfbUphaEJsTGRPSkhRQWtlcTJhUmV0RnI2MmluTTFrTUh3b2hHX1JVUzBPSzFfcjA5T1FNRmtWRkw5NWlsWHRYN1FqSl9RSlM4NjlXZ3E2dFN3TURzWDVrN2dzb0thOTMyc3RDaGVvSTFkSGtGVzBjalRBV3F6dlBGR1ZEZFpnUWVpcXhacF9wMmJXX0NNZ0cxU1E?oc=5"
+          "titel": "Siri, Buy Me an iPhone: What Apple’s Bet on AI Commerce Means for AAPL Stock - Barchart.com",
+          "kilde": "Barchart.com",
+          "dato": "2026-12-05T18:30:02+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEx5aG5TVnpZR2I2ams0eF9feFVaMWZacGluVkZYOTNsRjZaQzhIcldyb0RZQkx4a09ZeUNMM05NbXIyU0o5eWZlQnItb05xd0RIYjlHcUJlUzVwOXp4QllSck1KQmliaUhjLXRzQlpfNXBWRkhEbXBIMUNGRjJVSWhXTFlST0dhdXZlWmZWdFBrYVQ3LWlTbS1Eal9neDZYSzBoczFuZjRvX3FQaFFBS1c5bUJTMHJl?oc=5"
         }
       ]
     },
@@ -464,10 +472,16 @@
       "navn": "Microsoft",
       "nyheder": [
         {
-          "titel": "Microsoft Corporation (MSFT) stock price, news, quote and history - Yahoo Finance UK",
-          "kilde": "Yahoo Finance UK",
-          "dato": "2026-12-05T15:47:47+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41d2UzenppWG9mNk9od2RxVTIxSzNxTFJIYlV1U3lBX284NVY2NTBSSnRVclctbDNIODhyRTZPTFVYZ25YcHlYdVdOYUJXc3dvdnc?oc=5"
+          "titel": "MSFT Stock Quote Price and Forecast - CNN",
+          "kilde": "CNN",
+          "dato": "2026-12-05T12:43:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQX3dUSG5UYjhqVm1nRmNzS2pFY0VvMjFRVlQ0WWk0RzFlM2NQZ1lnR2M0b1JKOUlFRU1KZTllYnJfODBUd0RKQ0FzT2o2SmFJ?oc=5"
+        },
+        {
+          "titel": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
+          "kilde": "Yahoo Finance",
+          "dato": "2026-12-03T21:45:03+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmJYN2dpOVhseV8tb1puWHpzUlRkN3hsUUMxZ1FxbkZjcHluVER1Rjh0d2NwTXpVdFZYNGpyVzBQUWhYckRkSGtVTUFsa2ZFdlllWFZVT2tKcjFISDAyMUF1MVg1aU9zNjRqQk0yaktWNGxlUUFxdmtwVDF0eWl1TlRJS25GSmhsTVZkcTYwSldKRDhuRjM1NTBSbXJ6cnc?oc=5"
         },
         {
           "titel": "Microsoft Stock Plunges: What's Going On? - Benzinga",
@@ -486,12 +500,6 @@
           "kilde": "Trefis",
           "dato": "2026-12-02T14:45:42+00:00",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0t0anJZV2doVmxpVVY0cEFac2lES0lJaUgwaTBHb05nWHdyZExIMkljTHl0a19PYl9DS3kxVXJPakpmSUs2a04zTGxuSTVuUlBlZ3RkMmtyNENYVVFmVDE2MXY0X050d3g4Q0JGRkpYR2o1V0dMWmNzcEJseHhFRHhCSTFTUmhWNTRfSmpUb0hWVUdOTGxJWk1KRkpzbDNZdGtNb0NzRQ?oc=5"
-        },
-        {
-          "titel": "Microsoft Stock Is Now Down for 2026. Here's Where I Stand on It. - The Motley Fool",
-          "kilde": "The Motley Fool",
-          "dato": "2026-12-01T23:19:02+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLS1mMjBEeHk5WksyUUxJd0ItM3hUTDh5cTZzanhJYzRMVm5sc3hqRlgyNTVaNF94WTRoOGFHaUZSS1pyYm1rdm1UbEN3c2tTVVVaenB5RnJ2UTRhWVNNa1pJejhZN0NhLTRvbVY3TXRZVmNpSE5fVTNOS3RXQk5ZN0dOMGo3Z1FKS3FPaXNiVHVZYmlSNFF6amNzWEctV0xBWDJFLU43UU56QQ?oc=5"
         }
       ]
     },
@@ -500,10 +508,10 @@
       "navn": "Amazon",
       "nyheder": [
         {
-          "titel": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "kilde": "Yahoo! Finance Canada",
-          "dato": "2026-12-04T00:05:28+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52VmlnWW8wU2RIQTdZRHNkNlhzSXhpMHUwd29BNmZIV0x2R0pUYkN3SjhldXZIeW5xQTh6UkxienZKWHpwMExhaXZwYXZHM3dBUmc?oc=5"
+          "titel": "Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sale - Yahoo Finance",
+          "kilde": "Yahoo Finance",
+          "dato": "2026-12-03T10:10:04+00:00",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekNtVE9LbGxRaVJOajR0dkRDalpxOUVBXzVYSzZfOUVVTjEwZkVZVUNsSlM0aEVkcE0zQy11bi1HaVBUS3hKckxRZ1dEcEs1TWdYRUhPb0xTMFd5elkyNFJLNWo4TUVoQzNhN01STUpkM1dDeHdQZWMtaWRqOUEzcE4wbWFiZzVOSjVLeGhzaUt4MF83Wmo2YU1R?oc=5"
         },
         {
           "titel": "How to Play AMZN Stock as Amazon Rolls Out Project C2 - Barchart.com",
@@ -514,58 +522,28 @@
         {
           "titel": "Amazon.com (AMZN) Stock Price, Quote, News & History - Benzinga",
           "kilde": "Benzinga",
-          "dato": "2026-12-02T08:00:00+00:00",
+          "dato": "2026-12-04T20:50:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SZjlqbmRvNXg3eTVHUjNjRDl1SkQwd3hVdUptWWE5dEJkUDFaXzgwNWxUZ3gwU0ZwN3YyLW9ERGhzRUNUem9VUDRNbw?oc=5"
         },
         {
-          "titel": "Amazon (AMZN) Stock May Be A Bargain After $13B AI Notes Sale - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-12-03T10:10:04+00:00",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPekNtVE9LbGxRaVJOajR0dkRDalpxOUVBXzVYSzZfOUVVTjEwZkVZVUNsSlM0aEVkcE0zQy11bi1HaVBUS3hKckxRZ1dEcEs1TWdYRUhPb0xTMFd5elkyNFJLNWo4TUVoQzNhN01STUpkM1dDeHdQZWMtaWRqOUEzcE4wbWFiZzVOSjVLeGhzaUt4MF83Wmo2YU1R?oc=5"
+          "titel": "Amazon Stock Trading In A Range Sets Direction Toward A Quick Return - Investor's Business Daily",
+          "kilde": "Investor's Business Daily",
+          "dato": "2026-12-06T16:51:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXo0TkdiYkxlYXNnTnBXVlFRbWtuTDdLRmZnNkgyMTEtemRpVDJRZEJrVXVLTlJyWXdROFZmc0tYRFk3aVkwdzd5VkVRWThBcUlYc1BqdVZkMDV0b09IcFFacndSZnY5T3cwdmpfdHM4dFhQUVd2clcza2FscUYxSkh6akJWN3g4SUpPWUc3dGRQVkNPbjc0NHRrMDF2VEtB?oc=5"
         },
         {
-          "titel": "Amazon: It's Hard To Be Bearish Now (NASDAQ:AMZN) - Seeking Alpha",
-          "kilde": "Seeking Alpha",
-          "dato": "2026-12-01T14:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSFVqU0FEaUpaTlE1aF9KQmFESkpzNTVqYlZPZG5EWENSREF6dzlqXzA4ay1ncXV1UU1oVGZNSnR0cUd4aXZPS0xOQWhSS09rMF9BYkcxQ2pObWJqMVV2aXZrdDE3OTFzSzF3ZmFhSV9VU2F3Q2dRVFN5OGpjb0U?oc=5"
+          "titel": "Amazon Stock Price Forecast. Should You Buy AMZN? - StockInvest.us",
+          "kilde": "StockInvest.us",
+          "dato": "2026-12-04T22:17:42+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE54QnMteXQtMEdETHFWZGtDNHdEVFZVUmZuOXRhMG1fT1VVMUJUbzhmT0dBZ3Vud3RTVElTYUFIbEFpSF9TTGhIXw?oc=5"
         }
       ]
     },
     {
       "ticker": "META",
       "navn": "Meta",
-      "nyheder": [
-        {
-          "titel": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-12-03T21:45:03+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjZ3c2tkNXRjeXVBeERBV0VZMWhlNW44VEtDSnR1QU9VRmV4UFhsWDF5MEpLOEpSeS1aNDJWNHJROEVkUTVLRGhfdm1xTWU4eFhKdEFoOFFUSlFRSGhWaU1ncGxNS0NSekJMM2pKRlRVaTBfLU9HTGxjZHpST1YwM0J5cmZRX25wZ09RU1poYzg3alVjaUEzWkk0eUE?oc=5"
-        },
-        {
-          "titel": "1 Stat That Makes Meta Platforms Hard to Ignore This December - Nasdaq",
-          "kilde": "Nasdaq",
-          "dato": "2026-12-03T16:05:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOblZ6MU9XVDJfemVVcERfbnZmdldrNnRkSmNpRVhkT0xISENLdDZTcmt4MkJvdktuNWdwQ3MtU3dqNVdMb01BVF9kMWdnQUJQNURON1ZKV2pNMGRpQXd4TW5BWHdXcDBvOGRBZ3F4ZmFrSDh0VWVWSVZraVZrSmlhNU9HT1lhcXM?oc=5"
-        },
-        {
-          "titel": "Do You Really Understand Meta Stock’s Risk? - Trefis",
-          "kilde": "Trefis",
-          "dato": "2026-12-02T14:53:30+00:00",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHd6ck5QMXNUS2R2ZldzaHBLOU1Ubng2R01wQmV2Tm5hdjkyRkdXcnZOQzFtZ1RJNDk5Vlo5NEJmMlVqMmp1YkYtSkpIdVpmdUt6YzZrOEdIU2h6RW1KTHAwVm4tbDVQel9lMmFSaU1hSWFFRGZtWklDbXFzeWt3ejM0cDg3c3JpRFFmRV9nT1BROHhzSTlQOWZqbjhwdTNQNkhRXw?oc=5"
-        },
-        {
-          "titel": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next. - The Motley Fool",
-          "kilde": "The Motley Fool",
-          "dato": "2026-12-04T01:53:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV05QV0ZUWnNWVlM5bFZMdU9uNGJ2LWxlSGpWUmVGeW5lNFoyb19mS21fTHVod1BvME5aLV9DbTlTODY1VncyQWJISkFWek5HOXNMMEtaMFdJckozN21jRnVYOFRVVXNENEZ3bV9yVmIxaGdyME10Z2ZsX0tKMG11VGJoRDEyRjFnWWpDUDdUSHNEZzBCMG9JeVFGV0l4ZUJ6V2tNYWVPdUJZWm4ybVJ4aW9yWWVYNUdpRFdJNFczNFVod19FSUgtMWpxM3dBZExDVTZHdTBsTQ?oc=5"
-        },
-        {
-          "titel": "What's Going On With Meta Platforms Stock Wednesday? - Benzinga",
-          "kilde": "Benzinga",
-          "dato": "2026-12-02T15:49:43+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlp1NTA4cmJFbTNNMFNqamZYeENQYW5UdENUWENfRTNIWHZ6UUJxT0s3dHdpeVZpLVp4Y0loRDkyekpCUnp3TjJ0X3lLUS02Sy1ZUEtjMVhPdDdJdWlCZW5sOGc0QUZCSE5nak9rZk91U05GdXBSYnlEYnd5LTdwZHJWYWZLUGtTQV9wYWNHckZhWTQ0eERscUY4eVJNMXhjVnBhc21QZ3k?oc=5"
-        }
-      ]
+      "nyheder": [],
+      "fejl": true
     },
     {
       "ticker": "GOOGL",
@@ -578,10 +556,16 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUXdHZ2hGV0tzMlRIbmtNbE5JTVl4NmlmVFJkR2FWaUg3ZXZXOWxPMHlib0RvLUZ6WTRYc1RCd3B4ajZfU3pmaDZjQXNpNF9ueU5xazMtYTBybG5sYl9DWUpDR0ZLbGRaMUdWQmR1YUt0VVdBSHQ3Uk9RUHY1Q0ZZdlZfbklKVXpJQldyM3c5TQ?oc=5"
         },
         {
-          "titel": "Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout) - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-11-30T19:42:51+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbFJHb3J4X19fdTVmZndMdVJ2Y2ZzSnVqSVhyS3psdjNtbVV5XzhLdFNSZFpEa09mOWk4enpLZVctMUU4RVJjYi1TNTl1R0VhbWg5VXNWZ2RZWUxpNEFxWlBxbzJ3VDBJRXV4VXREMUtpekU0Yi1ubWlYYXhUX3VTVFJueURvek9jek8tMDh5T2dkSVhoMTJWRy1GaFQ?oc=5"
+          "titel": "Alphabet Inc. (GOOG.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "kilde": "Yahoo! Finance Canada",
+          "dato": "2026-12-05T00:30:09+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NV3FZVjdwVWdNLXdPNnloYnhERTVRVzN0WWIwekFTbnVLZ3BaWEpGT3NKUmE4ZUVGS3MxV2NHcUdDODVEZ1hJdGoyc29fSE5leHhGQ0Z3?oc=5"
+        },
+        {
+          "titel": "GOOGL Stock Quote Price and Forecast - CNN",
+          "kilde": "CNN",
+          "dato": "2026-12-04T21:15:20+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TN0xYSnd1c09YbHYwenM5TWM0WHJ6TmpBSElvd2paMzRiZHZsSDFzVzI1Q1ZncFdLR3N4emhqR1YxdGVkNUJiQVNYX3NsUVZxLXVrM28xbw?oc=5"
         },
         {
           "titel": "Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis - Investor's Business Daily",
@@ -590,16 +574,10 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3RHcWtkOUszb3lIUjQ3ZndGU05XWDlWeU5IQVJJMEJsUjh6NnFUaFdwVGR0QjVadkFOcm9IbkVsejNxUlJieEdzekQ4TXRsQmQ0ejVZMkpHRkw4TnQwWnB5MnJDLTBrSXBzTTVzdlpOc1ZnNEZpcDdBVWhDNG5wcF9NTVZHYVcxR3hCMVpvVU9OeVJhMko0Ym1qMDNiM1R2Wk9qREoyeUVOdGcwNjh2Qg?oc=5"
         },
         {
-          "titel": "Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout) - The Motley Fool",
-          "kilde": "The Motley Fool",
-          "dato": "2026-11-30T19:22:51+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSGRsdmVSWHNrckExVEkzNV81Wml5V3BoeDJLVFJQazh5aTV3eTRIQ3loUnIzWV81VUR2THdxSG5OWVc1aDFPSVZhQ2NQWUtPemxhOGZHNEJ0T3IxLW9Va25VRU9qQ0N6MHowNTRfYTdmTHJWTG8wZ1BWcncxeG9qTWV5V3UyMms2YXdtRGkyT2VpOVFMMUMzOFVZRmRBcGN6VUdLMENWN2tBRlJ6ZkVnR3d5TWZUU3VwWVNCbTVFQ21DUFU?oc=5"
-        },
-        {
-          "titel": "Why Is Google Stock Up Today? Alphabet Jumps 5.4% as Musk Says Google Wants More SpaceX Compute - Around Prague",
-          "kilde": "Around Prague",
-          "dato": "2026-11-30T16:53:29+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMS1Cc0ZqRHAzOUhabjZ6QkpXNmloZ3JvT25zTVJpOVFQcVhETnFPX1RMZlREYkxVY3FFa3kyZXdBai1YdnpiaFpwcGxwWlpKSjE5dnlnSGNjV0ZDeFF2bFdoX1F5TEVPdnpYMy1HNFY2X21LczdLNlo3Z3o0VDJVVTF5ckQtcUNQMENaZWlHaVdlbGxLUkxiakRVRU9EeGFnck9RMTR5OWlGNHE4N1ltX2oxSQ?oc=5"
+          "titel": "Alphabet Stock Rallies 6%: What's Driving the Gains? - Benzinga",
+          "kilde": "Benzinga",
+          "dato": "2026-11-30T18:14:02+00:00",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTVYSUFuS0FyNHhVd3RtMUJoMEFLUl84dE5VT09WUXBWLWg2RU94bGdzS21qR2d0bFlRY3pwODVVM0tHVVJSRnhpSk9OdjFXa29ubEFMRE1yMTZJRlFmbzRxc1lNMjRRNEFKYmZ5MHhYOVdXbm5IVEx1c3ZOLXVGWXp0Ui1LQkZYTXgxOWpYZF9PcjZPM3NsRWJjcm1BeTlKLVVya2tPS1huaG56MHc?oc=5"
         }
       ]
     },
@@ -632,10 +610,10 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUstWHNWUGJvSUdLU3puc0RxTlF2Z0ZKcnBRbW1fZDFZQlRGTkNOV2dBZnhNNTdxUkMwSXg0N2VtcEg0Z1g2eTdJaV9PSk05SG1wUGlobzdsVVg0NmxqelNOLU16aWJiQl94MFJZZlNBV2xXNjJXb2RSN2RkTTZGN1RHNTVnODEwUW40SzJTbE1HSEVhUHNkaXphQ2lyUzZFQXo3Ti1fYw?oc=5"
         },
         {
-          "titel": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues - Yahoo Finance",
-          "kilde": "Yahoo Finance",
-          "dato": "2026-12-03T19:08:25+00:00",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZYVWNhR1VrUGJpNFpMSVJaWkFaR0RfTkctRHR3TnczclVnNXE2UzRpb01ZZ2JSQUFOUXFCUmMtSk4wdnhranV2d0VldFFJU08wU0J3R1BMaS1mN2dkS1N2TEl4S012UlFOUnJzWFBOYXp1WGNHc1oyR1VrUGVuRndQYzUxX3YtSTBmNTlIS1UxVDJL?oc=5"
+          "titel": "Why Advanced Micro Devices (AMD) Stock Is Up Today - Quiver Quantitative",
+          "kilde": "Quiver Quantitative",
+          "dato": "2026-12-01T15:33:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3BIMVNMRHpBdXVvcUFwRnM2bjVZZGd4Wk5vbW5pX2w0R2hXMTM4RTdybFppb09CSnB5YWVfZmUxUzZEZlVpNFY5QXhCaGxZa3htbEFuUGRaVFk1Um5UZGxYc0hxRnVwSlR2N3g1ZzQ1LUEyc05PcVdrcmZIMl9iZzdFYlZkSE5FZm1ISU04c0Q?oc=5"
         }
       ]
     },
@@ -650,16 +628,16 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHhSQ29SOHNqWG5xV1Eyb2ZubjhCSUZBQ2x3VEc0eHNiaFV6YVBuM0FTZDVfemtfMUM2NDU1djgxbXl4aE5XSk03Z0t3X05LTnN6Vi1YVF9aOTI2cXM3M1cwM185OFhaWl85N3l2NGtZajdIZGwxcE1GZU1YNEFNdmtsT0pxdVlPRkJPWWVieTFTM2ZtcFczbEln?oc=5"
         },
         {
-          "titel": "Why Is Oracle Stock Falling Friday? - Benzinga",
-          "kilde": "Benzinga",
-          "dato": "2026-12-04T15:54:58+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFZHUmNZUnVyZ2hidUsyb2RYRFJMNE8zSWNJU2hWQzRZRFVGYy0tb2RabnJlcjkxN1FtUjczdnk1N3pwLXRmTTRHb1k1UVBGcnRKbko4WU9yLXg1TFQtVG8yY2dONkxCN0cyRXV0QXAtTTJyREJmQm9NQUIweWwxTVJmMUEtNTJhWnpmaUNvMUtBOWdMRXlWdDM4Q2Jza1k?oc=5"
-        },
-        {
           "titel": "Why Oracle Stock Is Falling Today - Nasdaq",
           "kilde": "Nasdaq",
           "dato": "2026-12-04T17:55:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mdFBDWGs2R0xJUzl4NVIza0ZQTllGOXJyYWpnQUJZWU84SEJCLUlRQk4taHVMcVhZY0J1OEdzZ09NTHhQTE5DQWRyMkh0aTV1dkZVSE9qX3ZPLUtHYmxKZmgtZHg5bGdDV3hkeHNxQQ?oc=5"
+        },
+        {
+          "titel": "Why Is Oracle Stock Falling Friday? - Benzinga",
+          "kilde": "Benzinga",
+          "dato": "2026-12-04T15:54:58+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNFZHUmNZUnVyZ2hidUsyb2RYRFJMNE8zSWNJU2hWQzRZRFVGYy0tb2RabnJlcjkxN1FtUjczdnk1N3pwLXRmTTRHb1k1UVBGcnRKbko4WU9yLXg1TFQtVG8yY2dONkxCN0cyRXV0QXAtTTJyREJmQm9NQUIweWwxTVJmMUEtNTJhWnpmaUNvMUtBOWdMRXlWdDM4Q2Jza1k?oc=5"
         },
         {
           "titel": "Why Oracle Stock Is Falling Today - The Motley Fool",
@@ -668,10 +646,10 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1hlUkdmRmZJeVBSeEVQelVwZmlwSWt6NXIzaXgzRWI4S2VyME9PYnZvTWFDRWJwci1kOWlHYm1Tdm5SQ2JZa2ZkY3VKTER5VFBIeDZDTUdjMHBYeWNEdnpydkFqMjd5SEdueDA0LW95cHNLeGZ5TmYwNnBIcVl2ZmJB?oc=5"
         },
         {
-          "titel": "Dear Oracle Stock Fans, Mark Your Calendars for December 14 - Barchart.com",
-          "kilde": "Barchart.com",
-          "dato": "2026-12-04T15:29:46+00:00",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdUU0YnFBWnFaVzZwSHJCYXBhdnc3UzM5MVdzdkUzUmt0cGdDV1J6dC1ienREeFcyZ0xOUkdPRjNlSzBmMk5WNzZKWGExV0dCR1dpTl81RFBIZUh4YTBwRHlpU2VlVS1CM0FYMm1GYkROYmNBZjRQZTlvdk43ZEZ6cU80Rk9ySjI2VDZoUlBEY3BLNTlVM0xSeGFjcWpTaEctOU5oSA?oc=5"
+          "titel": "Oracle Stock Price Forecast. Should You Buy ORCL? - StockInvest.us",
+          "kilde": "StockInvest.us",
+          "dato": "2026-12-04T22:45:28+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5SUHQxc200N2pkRC1UNWRzRS1KaUZNSjR4YWZQTWt4eDZ5NnFnNWZzei1pWmZ2U3FaWnFyTjJMQl9rMnR3c1NtRQ?oc=5"
         }
       ]
     }
