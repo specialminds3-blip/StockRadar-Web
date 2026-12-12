@@ -1,16 +1,16 @@
 {
-  "genereret": "2026-12-11T14:58:15.652835+00:00",
+  "genereret": "2026-12-12T14:44:16.313161+00:00",
   "metode": "Regelbaseret analyse af overskrifter",
   "aktier": [
     {
       "ticker": "NOVO-B.CO",
       "navn": "Novo Nordisk",
-      "score": -20,
-      "status": "Forsigtig pessimisme",
+      "score": 0,
+      "status": "Overvejende neutral omtale",
       "antal": 5,
       "positive": 0,
-      "negative": 1,
-      "neutrale": 4,
+      "negative": 0,
+      "neutrale": 5,
       "nyheder": [
         {
           "titel": "Novo Nordisk (NVO) Stock Moves -2.18%: What You Should Know - Yahoo Finance",
@@ -41,25 +41,23 @@
           "negative_ord": []
         },
         {
-          "titel": "Novo Nordisk A/S Stock 12‑Month Price Target Cut to $51.69, Implies 25% Upside - TradingView",
-          "kategori": "negativ",
-          "netto": -2,
+          "titel": "A $260 Million Reason Why Novo Nordisk Stock Is Rising Today - TradingView",
+          "kategori": "neutral",
+          "netto": 0,
           "positive_ord": [],
-          "negative_ord": [
-            "price target cut"
-          ]
+          "negative_ord": []
         }
       ]
     },
     {
       "ticker": "VWS.CO",
       "navn": "Vestas",
-      "score": -60,
-      "status": "Meget negativ omtale",
+      "score": -40,
+      "status": "Forsigtig pessimisme",
       "antal": 5,
-      "positive": 0,
+      "positive": 1,
       "negative": 3,
-      "neutrale": 2,
+      "neutrale": 1,
       "nyheder": [
         {
           "titel": "Vestas: Shares Fall Following a Second V236 Offshore Blade Failure - Morningstar",
@@ -71,7 +69,7 @@
           ]
         },
         {
-          "titel": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks - Bloomberg.com",
+          "titel": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks - Bloomberg",
           "kategori": "negativ",
           "netto": -3,
           "positive_ord": [],
@@ -80,17 +78,19 @@
           ]
         },
         {
-          "titel": "Vestas Wind Systems A/s Stock Price Forecast. Should You Buy VWDRY? - StockInvest.us",
+          "titel": "Vestas Wind Systems A/s Stock Price Forecast. Should You Buy VWS.CO? - StockInvest.us",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Vestas Wind Systems (CPSE:VWS) Faces A Valuation Test After Turbine Blade Failure - Yahoo Finance",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
+          "titel": "Vestas (CPSE:VWS) Stock Could Be Undervalued On Its 28% Slide - Yahoo Finance",
+          "kategori": "positiv",
+          "netto": 1,
+          "positive_ord": [
+            "undervalued"
+          ],
           "negative_ord": []
         },
         {
@@ -107,20 +107,13 @@
     {
       "ticker": "ORSTED.CO",
       "navn": "Ørsted",
-      "score": -20,
-      "status": "Forsigtig pessimisme",
+      "score": 0,
+      "status": "Overvejende neutral omtale",
       "antal": 5,
-      "positive": 0,
+      "positive": 1,
       "negative": 1,
-      "neutrale": 4,
+      "neutrale": 3,
       "nyheder": [
-        {
-          "titel": "Ørsted (CPH:ORSTED) Stock Looks About Right After New York Wind Backing - Yahoo Finance",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
         {
           "titel": "Ørsted A/s Stock Price Forecast. Should You Buy ORSTED.CO? - StockInvest.us",
           "kategori": "neutral",
@@ -138,17 +131,26 @@
           ]
         },
         {
-          "titel": "Orsted's Sunrise Wind project off US Northeast coast generates first electricity - marketscreener.com",
+          "titel": "Ørsted (CPSE:ORSTED) Stock Forecast & Analyst Predictions - Simply Wall St",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "3 Stocks With Clean Energy And Grid Exposure As AI Power Demand Climbs - Simply Wall St",
+          "titel": "Orsted's Sunrise Wind project off US Northeast coast generates first electricity - Reuters",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Vestas (CPSE:VWS) Stock Could Be Undervalued On Its 28% Slide - Yahoo Finance",
+          "kategori": "positiv",
+          "netto": 1,
+          "positive_ord": [
+            "undervalued"
+          ],
           "negative_ord": []
         }
       ]
@@ -192,7 +194,7 @@
           "negative_ord": []
         },
         {
-          "titel": "Kuehne + Nagel International AG (KHNGF) stock price, news, quote and history - Yahoo Finance Singapore",
+          "titel": "DSV A/S Repurchases 549,760 Shares Worth DKK 779 Million Under 2026 Buyback Programme - kalkine.co.uk",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -203,15 +205,15 @@
     {
       "ticker": "MAERSK-B.CO",
       "navn": "Mærsk",
-      "score": -20,
+      "score": -40,
       "status": "Forsigtig pessimisme",
       "antal": 5,
       "positive": 0,
-      "negative": 1,
-      "neutrale": 4,
+      "negative": 2,
+      "neutrale": 3,
       "nyheder": [
         {
-          "titel": "A.P. Møller - Mærsk A/S (MAERSK-B.CO) stock price, news, quote and history - Yahoo Finance Singapore",
+          "titel": "A.P. Møller - Mærsk A/S (MAERSK-B.CO) stock price, news, quote and history - Yahoo Finance Australia",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -219,13 +221,6 @@
         },
         {
           "titel": "A.P. Moller-Maersk: This Ship Could Go Down - Sell - Seeking Alpha",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
-          "titel": "A.P. Møller - Mærsk A/S (MAERSK-B.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -246,6 +241,15 @@
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
+        },
+        {
+          "titel": "Maersk stock falls after BofA rating cut on rate pressure and rising capex - Investing.com",
+          "kategori": "negativ",
+          "netto": -2,
+          "positive_ord": [],
+          "negative_ord": [
+            "stock falls"
+          ]
         }
       ]
     },
@@ -260,13 +264,6 @@
       "neutrale": 5,
       "nyheder": [
         {
-          "titel": "Danske Bank A/S (DANSKE.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
           "titel": "ETFs Investing in Danske Bank A/S Sponsored ADR Stocks - TradingView",
           "kategori": "neutral",
           "netto": 0,
@@ -274,21 +271,28 @@
           "negative_ord": []
         },
         {
-          "titel": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year - Bloomberg.com",
+          "titel": "Bank Stock Bulls See Sector’s Golden Stretch Adding Another Year - Bloomberg",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Danske Bank share buy-back programme: transactions in week 49 - www.marketscreener.com",
+          "titel": "Danske Bank: Bank of England to Hold Rate in December Before Tightening Further - marketscreener.com",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Equities: Volatility rises amid AI-driven sell-off - Danske Bank - www.tmgm.com",
+          "titel": "Jyske Bank A/S (JYSK.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Danske Bank: Bavarian Nordic has billions in the bank but few deals to spend them on - MedWatch",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -299,12 +303,12 @@
     {
       "ticker": "GMAB.CO",
       "navn": "Genmab",
-      "score": 20,
-      "status": "Forsigtig optimisme",
+      "score": 0,
+      "status": "Overvejende neutral omtale",
       "antal": 5,
-      "positive": 1,
+      "positive": 0,
       "negative": 0,
-      "neutrale": 4,
+      "neutrale": 5,
       "nyheder": [
         {
           "titel": "Genmab Shares Drop After Delay to FDA Submission for Lymphoma Drug - WSJ",
@@ -328,16 +332,14 @@
           "negative_ord": []
         },
         {
-          "titel": "Genmab and AbbVie delay US filing for epcoritamab, a key growth hope - MedWatch",
-          "kategori": "positiv",
-          "netto": 1,
-          "positive_ord": [
-            "growth"
-          ],
+          "titel": "Genmab: Epkinly's Delay Tests A Full Valuation, But The Pipeline Earns A Buy (NASDAQ:GMAB) - Seeking Alpha",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Genmab Stock Down on FDA Feedback for AbbVie-Partnered Cancer Drug - Zacks Investment Research",
+          "titel": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win - Fierce Pharma",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -350,18 +352,11 @@
       "navn": "Pandora",
       "score": 0,
       "status": "Overvejende neutral omtale",
-      "antal": 3,
+      "antal": 4,
       "positive": 0,
       "negative": 0,
-      "neutrale": 3,
+      "neutrale": 4,
       "nyheder": [
-        {
-          "titel": "Pandora A/S (PNDORA.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
         {
           "titel": "Where Does Pandora (CPSE:PNDORA) Value Sit After A 35% Run? - Yahoo Finance",
           "kategori": "neutral",
@@ -371,6 +366,20 @@
         },
         {
           "titel": "Pandora (CPSE:PNDORA) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Signet Jewelers Limited (SIG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "British Fashion Council, Pandora Launch Jewelry Fund for Emerging Talent in the U.K. - Yahoo Finance Singapore",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -389,14 +398,14 @@
       "neutrale": 4,
       "nyheder": [
         {
-          "titel": "Zealand Pharma A/S (ZEAL.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "titel": "Zealand Pharma A/S (ZEAL.CO) stock price, news, quote and history - Yahoo Finance UK",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Zealand Pharma A/S (ZLDPF) stock price, news, quote and history - Yahoo Finance UK",
+          "titel": "Zealand Pharma A/S (ZEAL.CO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -410,13 +419,6 @@
           "negative_ord": []
         },
         {
-          "titel": "The Escalator: Zealand Pharma, Alnylam, Ultragenyx and more - Medical Marketing and Media",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
           "titel": "Boehringer bets survodutide’s liver and organ benefits can give it an edge beyond headline weight loss - Drug Discovery & Development",
           "kategori": "negativ",
           "netto": -1,
@@ -424,6 +426,13 @@
           "negative_ord": [
             "loss"
           ]
+        },
+        {
+          "titel": "Generate Biomedicines extends slide, falling 11% (GENB:NASDAQ) - Seeking Alpha",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
         }
       ]
     },
@@ -432,11 +441,25 @@
       "navn": "Ambu",
       "score": 0,
       "status": "Overvejende neutral omtale",
-      "antal": 1,
+      "antal": 3,
       "positive": 0,
       "negative": 0,
-      "neutrale": 1,
+      "neutrale": 3,
       "nyheder": [
+        {
+          "titel": "Is Ambu (CPSE:AMBU B) Cheap Enough To Trust Its Cash Flow? - Yahoo Finance",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Embla Medical (CPSE:EMBLA) Stock Could Be A Bargain Following A 34% Fall - Yahoo Finance",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
         {
           "titel": "CHEMOMETEC A/S (CHEMM.CO) stock price, news, quote and history - Yahoo Finance UK",
           "kategori": "neutral",
@@ -449,22 +472,15 @@
     {
       "ticker": "NVDA",
       "navn": "NVIDIA",
-      "score": -20,
-      "status": "Forsigtig pessimisme",
+      "score": 0,
+      "status": "Overvejende neutral omtale",
       "antal": 5,
       "positive": 0,
-      "negative": 1,
-      "neutrale": 4,
+      "negative": 0,
+      "neutrale": 5,
       "nyheder": [
         {
-          "titel": "NVDA Stock Drops After-Hours: Nvidia’s Jensen Huang On Another Capitol Hill Hot Seat Next Week - Yahoo Finance",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
-          "titel": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
+          "titel": "Nvidia (NVDA) Stock Still Looks Discounted On Its 396% Five Year Run - Yahoo Finance",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -478,20 +494,25 @@
           "negative_ord": []
         },
         {
-          "titel": "Nvidia Stock Is Down More Than 40%. Is It Time to Load Up? - Nasdaq",
+          "titel": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock. - Investor's Business Daily",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Nvidia shares fall amid delayed SEC filing (NVDA:NASDAQ) - Seeking Alpha",
-          "kategori": "negativ",
-          "netto": -2,
+          "titel": "Nvidia Stock Is Down Near $130. Here's Why I'm Not Buying More Yet. - Nasdaq",
+          "kategori": "neutral",
+          "netto": 0,
           "positive_ord": [],
-          "negative_ord": [
-            "shares fall"
-          ]
+          "negative_ord": []
+        },
+        {
+          "titel": "Could Nvidia Stock Fall Below $100 Before the End of 2026? - The Motley Fool",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
         }
       ]
     },
@@ -553,7 +574,14 @@
       "neutrale": 5,
       "nyheder": [
         {
-          "titel": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label. - Yahoo Finance",
+          "titel": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction - Yahoo Finance",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Should You Buy Apple (AAPL) Stock? - US News Money",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -567,21 +595,14 @@
           "negative_ord": []
         },
         {
+          "titel": "AAPL Stock Drops 6% After Apple Passes AI-Driven Chip Costs to Consumers - BeInCrypto",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
           "titel": "Apple(AAPL) Stock Price Today | Quotes & News - Moomoo",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
-          "titel": "Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction - 24/7 Wall St.",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
-          "titel": "Apple (AAPL) Stock Price, Quote, News & History - Benzinga",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -607,20 +628,11 @@
           "negative_ord": []
         },
         {
-          "titel": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027 - The Motley Fool",
+          "titel": "Microsoft Corp (MSFT) Stock Price and Data - Business Insider",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
-        },
-        {
-          "titel": "Microsoft Stock Plunges: What's Going On? - Benzinga",
-          "kategori": "negativ",
-          "netto": -3,
-          "positive_ord": [],
-          "negative_ord": [
-            "stock plunges"
-          ]
         },
         {
           "titel": "Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",
@@ -632,11 +644,20 @@
           ]
         },
         {
-          "titel": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI. - Barchart.com",
+          "titel": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027 - The Motley Fool",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
+        },
+        {
+          "titel": "Microsoft Stock Falls Wednesday: What's Going On? - Benzinga",
+          "kategori": "negativ",
+          "netto": -2,
+          "positive_ord": [],
+          "negative_ord": [
+            "stock falls"
+          ]
         }
       ]
     },
@@ -651,14 +672,7 @@
       "neutrale": 5,
       "nyheder": [
         {
-          "titel": "How to Play AMZN Stock as Amazon Rolls Out Project C2 - Yahoo Finance",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
-          "titel": "Amazon.Com Inc (AMZN) Stock Price and Data - Business Insider",
+          "titel": "Prediction: This Will Be Amazon's Stock Price at the End of 2027 - Yahoo Finance",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -672,6 +686,13 @@
           "negative_ord": []
         },
         {
+          "titel": "Amazon.Com Inc (AMZN) Stock Price and Data - Business Insider",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
           "titel": "Amazon(AMZN) Stock Price Today | Quotes & News - Moomoo",
           "kategori": "neutral",
           "netto": 0,
@@ -679,7 +700,7 @@
           "negative_ord": []
         },
         {
-          "titel": "New York City’s Amazon Bill Doesn’t Stop J.P. Morgan From Saying It’s Time to Sell UPS Stock - Barron's",
+          "titel": "What's Going On With Amazon Stock Thursday? - Benzinga",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -705,7 +726,7 @@
           "negative_ord": []
         },
         {
-          "titel": "Meta Platforms, Inc. Class A Common Stock (META) Stock Price and Data - Business Insider",
+          "titel": "Why is Meta Platforms stock rallying today? - Investing.com",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -726,7 +747,7 @@
           "negative_ord": []
         },
         {
-          "titel": "Meta Stock May Have Lost Its Muse Pop, but the AI Agent Hasn’t Lost Momentum - Barron's",
+          "titel": "Meta Platforms(META) Stock Price Today | Quotes & News - Moomoo",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -745,13 +766,6 @@
       "neutrale": 5,
       "nyheder": [
         {
-          "titel": "Alphabet Inc. Class A Common Stock (GOOGL) Stock Price and Data - Business Insider",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
           "titel": "Google Cloud Doubled, the Stock Fell. Is Alphabet (GOOGL) a 2027 Buy-and-Hold? - Yahoo Finance",
           "kategori": "neutral",
           "netto": 0,
@@ -759,21 +773,28 @@
           "negative_ord": []
         },
         {
-          "titel": "Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis - Investor's Business Daily",
+          "titel": "Alphabet Inc. Class A Common Stock (GOOGL) Stock Price and Data - Business Insider",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Alphabet Inc (GOOGL) Stock Price, Quote, News & History - Benzinga",
+          "titel": "GOOG Stock Quote Price and Forecast - CNN",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Alphabet: The Market Still Prices A Search Company That No Longer Exists - Seeking Alpha",
+          "titel": "Prediction: This Will Be Alphabet's Stock Price at the End of 2027 - Nasdaq",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027 - The Motley Fool",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -799,14 +820,14 @@
           "negative_ord": []
         },
         {
-          "titel": "Why Advanced Micro Devices Stock Is Down Today - The Motley Fool",
+          "titel": "Why Advanced Micro Devices Stock Was Falling Today - Nasdaq",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027? - Nasdaq",
+          "titel": "Advanced Micro Devices (AMD) Stock Price and Data - Business Insider",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -820,7 +841,7 @@
           "negative_ord": []
         },
         {
-          "titel": "Advanced Micro Devices (AMD) Stock Price and Data - Business Insider",
+          "titel": "Why Advanced Micro Devices Stock Was Falling Today - The Motley Fool",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -839,14 +860,7 @@
       "neutrale": 5,
       "nyheder": [
         {
-          "titel": "Why Oracle Stock Is Falling Today - Yahoo Finance",
-          "kategori": "neutral",
-          "netto": 0,
-          "positive_ord": [],
-          "negative_ord": []
-        },
-        {
-          "titel": "Why Oracle Stock Is Falling Today - Nasdaq",
+          "titel": "Oracle (ORCL) Stock Sees Modest Fair Value Cut As Analysts Weigh AI Demand And Costs - Yahoo Finance",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
@@ -860,14 +874,21 @@
           "negative_ord": []
         },
         {
-          "titel": "Why Oracle Stock Is Falling Today - The Motley Fool",
+          "titel": "Oracle Stock Seen Facing 'Max Negative' Sentiment As Earnings Test Awaits - Investor's Business Daily",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
           "negative_ord": []
         },
         {
-          "titel": "Here’s Why Oracle (ORCL) Stock May Have a Solid Chance of Hitting $110 Soon - Barchart.com",
+          "titel": "Oracle Corp (ORCL) Stock Price and Data - Business Insider",
+          "kategori": "neutral",
+          "netto": 0,
+          "positive_ord": [],
+          "negative_ord": []
+        },
+        {
+          "titel": "Oracle Stock Has Lost About Half Its Value in 2026. History Says What It Usually Does After Its December Earnings Report. - The Motley Fool",
           "kategori": "neutral",
           "netto": 0,
           "positive_ord": [],
